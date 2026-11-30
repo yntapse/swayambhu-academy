@@ -94,27 +94,20 @@
       }
     };
   </script>
-</head>
+<link href="/stitch/responsive.css" rel="stylesheet"/></head>
 <body class="bg-surface font-sans text-on-surface antialiased selection:bg-secondary-fixed selection:text-forest">
 <!-- Header Navigation (Matching Home SCREEN_3 Editorial Aesthetic) -->
 <header class="fixed top-0 left-0 right-0 z-50 bg-[#f7f4ed]/90 backdrop-blur-md border-b border-outline-variant/50">
 <div class="h-20 max-w-7xl mx-auto px-6 flex items-center justify-between gap-4">
 <div class="flex items-center gap-3">
 <a class="flex items-center gap-3 group" data-path="home" href="/" target="_top">
-<img alt="Swayambhu Academy Logo" class="h-9 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrDwZECXPPXeeQztwY7AGe9FhMfRYm2WsSzrQZhK9aEco7wwhD8nHNw2nZ7EU7FEAijncriovhyXhlsLuUFQ2Wwyr_5Guvx8X6BnCXpXKHFbHGauIj9qqC5DA2scoRrW76jwhnTARhf6qSA1XlGUsinr6lg-sDymOqorSWX3ccp66WS48BZUFkCu5sNiTLVdSR-Is40jvv3uMmk7urumQ48S09otF8nFznPFpjrM7aho"/>
+<svg aria-hidden="true" class="w-8 h-8 shrink-0" fill="none" viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 28C16 28 7 22.5 7 13.5C7 8.5 11 4.5 16 4C21 4.5 25 8.5 25 13.5C25 22.5 16 28 16 28Z" fill="#123C32"></path><path d="M16 26C16 20 18.5 13.5 24 9.5" stroke="#D9A441" stroke-linecap="round" stroke-width="1.75"></path><circle cx="16" cy="10" fill="#D9A441" r="1.75"></circle></svg>
 <span class="font-serif text-xl tracking-tight text-forest font-semibold">Swayambhu <span class="font-sans text-saffron-dark font-semibold text-lg">Academy</span></span>
 </a>
 </div>
-<nav class="hidden lg:flex items-center gap-1" data-active-classes="bg-secondary-fixed text-forest font-semibold rounded-lg">
-<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="programs" href="/programs" target="_top">Programs</a>
-<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="outcomes" href="#">Outcomes</a>
-<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="why-us" href="#">Why Us</a>
-<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="student-stories" href="#">Student Stories</a>
-<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="about" href="#">About</a>
-<a aria-current="page" class="px-3.5 py-2 rounded-lg text-sm bg-secondary-fixed text-forest font-semibold transition-colors" data-path="contact" href="/book-a-call" target="_top">Contact &amp; Book</a>
-</nav>
+<nav class="hidden lg:flex items-center gap-1" data-active-classes="bg-secondary-fixed text-forest font-semibold rounded-lg"><a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium whitespace-nowrap" data-path="programs" href="/programs" target="_top">Programs</a><a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium whitespace-nowrap" data-path="services" href="/services" target="_top">Services</a><a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium whitespace-nowrap" data-path="companies" href="/#companies" target="_top">Companies</a><a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium whitespace-nowrap" data-path="student-stories" href="/#stories" target="_top">Student Stories</a><a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium whitespace-nowrap" data-path="contact" href="/contact" target="_top">Contact</a></nav>
 <div class="flex items-center gap-3">
-<a class="hidden sm:inline-flex items-center text-sm font-medium text-forest hover:text-saffron-dark px-3 py-2 transition-colors" data-path="sign-in" href="#">Sign In</a>
+<a class="hidden sm:inline-flex items-center text-sm font-medium text-forest hover:text-saffron-dark px-3 py-2 transition-colors" data-path="sign-in" href="/portal" target="_top">Sign In</a>
 <a class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-semibold bg-forest text-[#f7f4ed] hover:bg-forest-dark border border-forest transition-all shadow-sm" data-path="book-free-career-call" href="/book-a-call" target="_top">
           Book a Free Career Call
         </a>
@@ -150,13 +143,13 @@
 </div>
 </div>
 <!-- Trust Proof Strip (Warm Editorial Style) -->
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 py-6 text-on-surface">
+<div class="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 py-6 text-on-surface">
 <div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/80 border border-outline-variant/60 shadow-xs">
 <div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-forest">
 <span class="material-symbols-outlined text-xl">school</span>
 </div>
 <div>
-<div class="font-serif text-xl font-bold text-forest leading-none">1,000+</div>
+<div class="font-serif text-lg sm:text-xl font-bold text-forest leading-tight">1,000+</div>
 <div class="text-xs text-on-surface-variant mt-1 font-medium">Learners Guided</div>
 </div>
 </div>
@@ -165,8 +158,8 @@
 <span class="material-symbols-outlined text-xl">hub</span>
 </div>
 <div>
-<div class="font-serif text-xl font-bold text-forest leading-none">10 Industry Tracks</div>
-<div class="text-xs text-on-surface-variant mt-1 font-medium">Data &amp; Cloud Programs</div>
+<div class="font-serif text-lg sm:text-xl font-bold text-forest leading-tight">14 Data Courses</div>
+<div class="text-xs text-on-surface-variant mt-1 font-medium">Engineering, Analytics &amp; Science</div>
 </div>
 </div>
 <div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/80 border border-outline-variant/60 shadow-xs">
@@ -174,7 +167,7 @@
 <span class="material-symbols-outlined text-xl">sentiment_satisfied</span>
 </div>
 <div>
-<div class="font-serif text-xl font-bold text-forest leading-none">0 Pushy Calls</div>
+<div class="font-serif text-lg sm:text-xl font-bold text-forest leading-tight">0 Pushy Calls</div>
 <div class="text-xs text-on-surface-variant mt-1 font-medium">Strict Mentorship Only</div>
 </div>
 </div>
@@ -183,7 +176,7 @@
 <span class="material-symbols-outlined text-xl">verified</span>
 </div>
 <div>
-<div class="font-serif text-xl font-bold text-forest leading-none">100% Free</div>
+<div class="font-serif text-lg sm:text-xl font-bold text-forest leading-tight">100% Free</div>
 <div class="text-xs text-on-surface-variant mt-1 font-medium">30-Min Diagnostic</div>
 </div>
 </div>
@@ -660,7 +653,7 @@
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
 <div class="lg:col-span-2 space-y-4">
 <div class="flex items-center gap-3">
-<img alt="Swayambhu Academy Logo" class="h-8 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ALJJyrDwZECXPPXeeQztwY7AGe9FhMfRYm2WsSzrQZhK9aEco7wwhD8nHNw2nZ7EU7FEAijncriovhyXhlsLuUFQ2Wwyr_5Guvx8X6BnCXpXKHFbHGauIj9qqC5DA2scoRrW76jwhnTARhf6qSA1XlGUsinr6lg-sDymOqorSWX3ccp66WS48BZUFkCu5sNiTLVdSR-Is40jvv3uMmk7urumQ48S09otF8nFznPFpjrM7aho"/>
+<svg aria-hidden="true" class="w-8 h-8 shrink-0" fill="none" viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 28C16 28 7 22.5 7 13.5C7 8.5 11 4.5 16 4C21 4.5 25 8.5 25 13.5C25 22.5 16 28 16 28Z" fill="#f6fbf3"></path><path d="M16 26C16 20 18.5 13.5 24 9.5" stroke="#D9A441" stroke-linecap="round" stroke-width="1.75"></path><circle cx="16" cy="10" fill="#D9A441" r="1.75"></circle></svg>
 <span class="font-serif text-xl font-bold tracking-tight text-[#f7f4ed]">Swayambhu Academy</span>
 </div>
 <p class="text-xs sm:text-sm text-[#f7f4ed]/70 max-w-sm leading-relaxed">
@@ -688,7 +681,7 @@
 <div>
 <div class="font-serif text-sm text-[#f7f4ed] font-semibold mb-4 tracking-wider uppercase">Programs</div>
 <ul class="space-y-2.5 text-xs text-[#f7f4ed]/70">
-<li><a class="hover:text-saffron transition-colors" data-path="data-engineering-bootcamp" href="#">Data Engineering Bootcamp</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="data-engineering-bootcamp" href="/programs" target="_top">Data Engineering Bootcamp</a></li>
 <li><a class="hover:text-saffron transition-colors" data-path="data-analytics-power-bi" href="#">Data Analytics &amp; Power BI</a></li>
 <li><a class="hover:text-saffron transition-colors" data-path="azure-data-engineer" href="#">Azure Data Engineer</a></li>
 <li><a class="hover:text-saffron transition-colors" data-path="ai-fundamentals" href="#">AI Fundamentals</a></li>
@@ -699,11 +692,11 @@
 <div>
 <div class="font-serif text-sm text-[#f7f4ed] font-semibold mb-4 tracking-wider uppercase">Quick Links</div>
 <ul class="space-y-2.5 text-xs text-[#f7f4ed]/70">
-<li><a class="hover:text-saffron transition-colors" data-path="outcomes" href="#">Outcomes</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="outcomes" href="/#stories" target="_top">Outcomes</a></li>
 <li><a class="hover:text-saffron transition-colors" data-path="curriculum-standard" href="#">Curriculum Standard</a></li>
-<li><a class="hover:text-saffron transition-colors" data-path="about" href="#">About Swayambhu</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="about" href="/#why" target="_top">About Swayambhu</a></li>
 <li><a class="hover:text-saffron transition-colors" data-path="mentor-network" href="#">Mentor Network</a></li>
-<li><a class="hover:text-saffron transition-colors" data-path="student-stories" href="#">Student Stories</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="student-stories" href="/#stories" target="_top">Student Stories</a></li><li><a class="hover:text-saffron transition-colors" data-path="services" href="/services" target="_top">Services</a></li><li><a class="hover:text-saffron transition-colors" data-path="companies" href="/#companies" target="_top">Companies</a></li>
 <li><a class="hover:text-saffron transition-colors" data-path="faq" href="#">FAQ</a></li>
 </ul>
 </div>
@@ -731,7 +724,7 @@
 </div>
 </div>
 <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#f7f4ed]/60">
-<p>© 2025 Swayambhu Academy. All rights reserved.</p>
+<p>© 2026 Swayambhu Academy. All rights reserved.</p>
 <div class="flex flex-wrap items-center gap-6">
 <a class="hover:text-[#f7f4ed] transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a>
 <a class="hover:text-[#f7f4ed] transition-colors" data-path="terms-of-service" href="#">Terms of Service</a>
@@ -863,4 +856,4 @@
       if (stepTitleLabel) stepTitleLabel.textContent = "BOOKING CONFIRMED";
     }
   </script>
-</body></html>
+<script src="/stitch/site-nav.js"></script></body></html>

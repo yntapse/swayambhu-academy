@@ -87,7 +87,7 @@
       color: #123c32;
     }
   </style>
-</head>
+<link href="/stitch/responsive.css" rel="stylesheet"/></head>
 <body class="font-sans bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-primary">
 <!-- HEADER / NAVIGATION -->
 <header class="fixed top-0 left-0 right-0 z-50 bg-[#f7f4ed]/90 backdrop-blur-md border-b border-[#123c32]/10 transition-all">
@@ -103,15 +103,9 @@
 </div>
 </a>
 </div>
-<nav class="hidden lg:flex items-center gap-8 text-[15px] font-medium text-on-surface-variant">
-<a aria-current="page" class="text-primary font-semibold relative after:absolute after:bottom-[-6px] after:left-0 after:right-0 after:h-[2px] after:bg-primary" data-path="programs" href="/programs" target="_top">Programs</a>
-<a class="hover:text-primary transition-colors" data-path="learning-experience" href="#">Learning Experience</a>
-<a class="hover:text-primary transition-colors" data-path="student-stories" href="#">Student Stories</a>
-<a class="hover:text-primary transition-colors" data-path="about" href="#">About</a>
-<a class="hover:text-primary transition-colors" data-path="contact" href="/book-a-call" target="_top">Contact</a>
-</nav>
+<nav class="hidden lg:flex items-center gap-8 text-[15px] font-medium text-on-surface-variant"><a aria-current="page" class="hover:text-primary transition-colors whitespace-nowrap text-primary font-semibold" data-path="programs" href="/programs" target="_top">Programs</a><a class="hover:text-primary transition-colors whitespace-nowrap" data-path="services" href="/services" target="_top">Services</a><a class="hover:text-primary transition-colors whitespace-nowrap" data-path="companies" href="/#companies" target="_top">Companies</a><a class="hover:text-primary transition-colors whitespace-nowrap" data-path="student-stories" href="/#stories" target="_top">Student Stories</a><a class="hover:text-primary transition-colors whitespace-nowrap" data-path="contact" href="/contact" target="_top">Contact</a></nav>
 <div class="flex items-center gap-4">
-<a class="hidden sm:inline-flex items-center text-sm font-semibold text-on-surface hover:text-primary transition-colors px-2 py-2" data-path="sign-in" href="#">Sign In</a>
+<a class="hidden sm:inline-flex items-center text-sm font-semibold text-on-surface hover:text-primary transition-colors px-2 py-2" data-path="sign-in" href="/portal" target="_top">Sign In</a>
 <a class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-medium bg-primary text-surface hover:bg-[#1b4d41] transition-all shadow-[0_2px_10px_rgba(18,60,50,0.15)] group" data-path="book-free-career-call" href="/book-a-call" target="_top">
 <span>Book a Free Career Call</span>
 <span class="material-symbols-outlined text-sm ml-1.5 group-hover:translate-x-0.5 transition-transform text-accent-gold">arrow_forward</span>
@@ -137,8 +131,8 @@
 <div class="w-full max-w-2xl mt-10">
 <div class="relative flex items-center bg-surface-container-lowest rounded-2xl border border-[#123c32]/15 shadow-[0_4px_24px_rgba(18,60,50,0.06)] p-2 focus-within:border-primary transition-all">
 <span class="material-symbols-outlined text-secondary ml-3 text-2xl">search</span>
-<input class="w-full px-4 py-3 bg-transparent text-on-surface font-sans text-sm placeholder:text-outline focus:outline-none" id="curriculum-search" placeholder="Search by role, stack, or skill (e.g. PySpark, Power BI, Azure, Fabric)..." type="text"/>
-<button class="inline-flex items-center gap-1.5 px-6 py-3 rounded-xl font-sans text-sm font-semibold bg-primary text-surface hover:bg-[#1b4d41] transition-all">
+<input class="w-full min-w-0 px-3 sm:px-4 py-3 bg-transparent text-on-surface font-sans text-sm placeholder:text-outline focus:outline-none" id="curriculum-search" placeholder="Search by role, stack, or skill (e.g. PySpark, Python, Power BI, Tableau, Snowflake)..." type="text"/>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-6 py-3 rounded-xl font-sans text-sm font-semibold bg-primary text-surface hover:bg-[#1b4d41] transition-all">
               Search
             </button>
 </div>
@@ -148,47 +142,57 @@
 <button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">Data Engineering</button>
 <button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">Business Intelligence</button>
 <button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">Cloud Architecture</button>
-<button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">AI &amp; ML</button>
+<button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">AI &amp; ML</button><button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">PySpark</button><button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">Python</button><button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">Tableau</button><button class="quick-search-tag px-3 py-1 rounded-full bg-secondary-fixed/60 hover:bg-secondary-fixed text-primary font-medium transition-colors">Snowflake</button>
 </div>
 </div>
 </div>
 </section>
 <!-- CATALOG FILTER TABS & EDITORIAL GRID -->
-<section class="w-full pb-24 px-6 max-w-[1240px] mx-auto">
+<section class="w-full pb-24 px-6 max-w-[1240px] mx-auto overflow-hidden">
 <!-- Filter Bar -->
-<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-[#123c32]/10 mb-10">
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4 pb-8 border-b border-[#123c32]/10 mb-10">
 <!-- Domain Tabs -->
-<div class="flex flex-wrap items-center gap-2">
-<button class="filter-domain-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-primary text-surface shadow-sm" data-domain="all">
-            All Programs (6)
+<div class="flex flex-nowrap sm:flex-wrap items-center gap-2 overflow-x-auto -mx-6 px-6 sm:mx-0 sm:px-0 pb-1 [scrollbar-width:none]">
+<button class="filter-domain-btn shrink-0 whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-primary text-surface shadow-sm" data-domain="all">
+            All Programs (14)
           </button>
-<button class="filter-domain-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="data-engineering">
+<button class="filter-domain-btn shrink-0 whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="data-engineering">
             Data Engineering
           </button>
-<button class="filter-domain-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="bi-analytics">
-            BI &amp; Analytics
+<button class="filter-domain-btn shrink-0 whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="bi-analytics">
+            Data Analytics &amp; BI
           </button>
-<button class="filter-domain-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="cloud-infra">
-            Cloud Architecture
+<button class="filter-domain-btn shrink-0 whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="cloud-infra">
+            Cloud Data Platforms
           </button>
-<button class="filter-domain-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="ai-ml">
-            AI &amp; Machine Learning
+<button class="filter-domain-btn shrink-0 whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="ai-ml">
+            Data Science &amp; AI
+          </button>
+<button class="filter-domain-btn shrink-0 whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-surface-container-low text-on-surface hover:bg-secondary-fixed" data-domain="placement">
+            Data Interview Prep
           </button>
 </div>
 <!-- Schedule/Level Select -->
-<div class="flex items-center gap-3 text-xs sm:text-sm">
+<div class="grid grid-cols-[auto_1fr] sm:flex sm:flex-wrap items-center gap-3 text-xs sm:text-sm">
 <span class="text-secondary font-medium">Schedule:</span>
 <select class="px-3.5 py-1.5 bg-surface-container-lowest border border-[#123c32]/15 rounded-lg text-on-surface text-xs sm:text-sm focus:outline-none focus:border-primary cursor-pointer" id="schedule-select">
 <option value="all">All Cohort Types</option>
 <option value="weekend">Weekend Batches (Sat &amp; Sun)</option>
 <option value="weekday">Weekday Evenings (Mon-Thu)</option>
 </select>
+<span class="text-secondary font-medium sm:ml-2">Mode:</span>
+<select class="px-3.5 py-1.5 bg-surface-container-lowest border border-[#123c32]/15 rounded-lg text-on-surface text-xs sm:text-sm focus:outline-none focus:border-primary cursor-pointer" id="mode-select">
+<option value="all">Online &amp; Offline</option>
+<option value="online">Live Online</option>
+<option value="offline">Offline Classroom (Mumbai)</option>
+<option value="hybrid">Hybrid</option>
+</select>
 </div>
 </div>
 <!-- EDITORIAL PROGRAM CARDS (3x2 Grid) -->
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="programs-container">
 <!-- CARD 1: Data Engineering Bootcamp -->
-<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="data-engineering" data-keywords="spark databricks azure kafka airflow data engineering python sql lakehouse" data-level="advanced" data-schedule="weekend">
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="data-engineering" data-keywords="spark databricks azure kafka airflow data engineering python sql lakehouse" data-level="advanced" data-mode="online" data-schedule="weekend">
 <div class="space-y-5">
 <div class="flex items-center justify-between text-xs">
 <span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">
@@ -233,18 +237,17 @@
 <span class="flex items-center gap-1.5 text-on-surface font-medium">
 <span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Cohort: 15th Proximo
               </span>
-<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="#">
-                Syllabus <span class="material-symbols-outlined text-sm">download</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span>
 </a>
 </div>
-<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-engineering-bootcamp" href="#">
-<span>View Curriculum</span>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-engineering-bootcamp" href="/contact?service=online-courses&amp;course=data-engineering-bootcamp" target="_top">
+<span>Enquire About This Course</span>
 <span class="material-symbols-outlined text-base">arrow_forward</span>
 </a>
 </div>
 </div>
 <!-- CARD 2: Data Analytics with SQL & Power BI -->
-<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="bi-analytics" data-keywords="sql power bi analytics python postgresql dax reporting business intelligence" data-level="foundational" data-schedule="weekday">
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="bi-analytics" data-keywords="sql power bi analytics python postgresql dax reporting business intelligence" data-level="foundational" data-mode="online" data-schedule="weekday">
 <div class="space-y-5">
 <div class="flex items-center justify-between text-xs">
 <span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">
@@ -289,18 +292,17 @@
 <span class="flex items-center gap-1.5 text-on-surface font-medium">
 <span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Cohort: 15th Proximo
               </span>
-<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="#">
-                Syllabus <span class="material-symbols-outlined text-sm">download</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span>
 </a>
 </div>
-<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-analytics-power-bi" href="#">
-<span>View Curriculum</span>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-analytics-power-bi" href="/contact?service=online-courses&amp;course=data-analytics-power-bi" target="_top">
+<span>Enquire About This Course</span>
 <span class="material-symbols-outlined text-base">arrow_forward</span>
 </a>
 </div>
 </div>
 <!-- CARD 3: Microsoft Azure Data Engineer -->
-<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="cloud-infra" data-keywords="azure synapse adls dp-203 stream analytics cloud data engineer lakehouse" data-level="intermediate" data-schedule="weekend">
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="cloud-infra" data-keywords="azure synapse adls dp-203 stream analytics cloud data engineer lakehouse" data-level="intermediate" data-mode="online" data-schedule="weekend">
 <div class="space-y-5">
 <div class="flex items-center justify-between text-xs">
 <span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">
@@ -345,18 +347,17 @@
 <span class="flex items-center gap-1.5 text-on-surface font-medium">
 <span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Cohort: 15th Proximo
               </span>
-<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="#">
-                Syllabus <span class="material-symbols-outlined text-sm">download</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span>
 </a>
 </div>
-<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="azure-data-engineer" href="#">
-<span>View Curriculum</span>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="azure-data-engineer" href="/contact?service=online-courses&amp;course=azure-data-engineer" target="_top">
+<span>Enquire About This Course</span>
 <span class="material-symbols-outlined text-base">arrow_forward</span>
 </a>
 </div>
 </div>
 <!-- CARD 4: AI & LLM Application Engineering -->
-<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="ai-ml" data-keywords="ai ml langchain llm openai vector database rag agent engineering" data-level="advanced" data-schedule="weekend">
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="ai-ml" data-keywords="ai ml langchain llm openai vector database rag agent engineering" data-level="advanced" data-mode="online" data-schedule="weekend">
 <div class="space-y-5">
 <div class="flex items-center justify-between text-xs">
 <span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">
@@ -401,18 +402,17 @@
 <span class="flex items-center gap-1.5 text-on-surface font-medium">
 <span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Cohort: 15th Proximo
               </span>
-<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="#">
-                Syllabus <span class="material-symbols-outlined text-sm">download</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span>
 </a>
 </div>
-<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="ai-fundamentals" href="#">
-<span>View Curriculum</span>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="ai-fundamentals" href="/contact?service=online-courses&amp;course=ai-fundamentals" target="_top">
+<span>Enquire About This Course</span>
 <span class="material-symbols-outlined text-base">arrow_forward</span>
 </a>
 </div>
 </div>
 <!-- CARD 5: Power BI for Enterprise Analytics -->
-<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="bi-analytics" data-keywords="power bi enterprise analytics dax power query reports dashboards fabric" data-level="intermediate" data-schedule="weekday">
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="bi-analytics" data-keywords="power bi enterprise analytics dax power query reports dashboards fabric" data-level="intermediate" data-mode="online" data-schedule="weekday">
 <div class="space-y-5">
 <div class="flex items-center justify-between text-xs">
 <span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">
@@ -456,18 +456,17 @@
 <span class="flex items-center gap-1.5 text-on-surface font-medium">
 <span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Cohort: 15th Proximo
               </span>
-<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="#">
-                Syllabus <span class="material-symbols-outlined text-sm">download</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span>
 </a>
 </div>
-<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-analytics-power-bi" href="#">
-<span>View Curriculum</span>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-analytics-power-bi" href="/contact?service=online-courses&amp;course=data-analytics-power-bi" target="_top">
+<span>Enquire About This Course</span>
 <span class="material-symbols-outlined text-base">arrow_forward</span>
 </a>
 </div>
 </div>
 <!-- CARD 6: SQL & Database Engineering -->
-<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="data-engineering" data-keywords="sql postgresql database indexing stored procedures query optimization relational" data-level="foundational" data-schedule="weekday">
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="data-engineering" data-keywords="sql postgresql database indexing stored procedures query optimization relational" data-level="foundational" data-mode="online" data-schedule="weekday">
 <div class="space-y-5">
 <div class="flex items-center justify-between text-xs">
 <span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">
@@ -511,14 +510,221 @@
 <span class="flex items-center gap-1.5 text-on-surface font-medium">
 <span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Cohort: 15th Proximo
               </span>
-<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="#">
-                Syllabus <span class="material-symbols-outlined text-sm">download</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span>
 </a>
 </div>
-<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="sql-database" href="#">
-<span>View Curriculum</span>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="sql-database" href="/contact?service=online-courses&amp;course=sql-database" target="_top">
+<span>Enquire About This Course</span>
 <span class="material-symbols-outlined text-base">arrow_forward</span>
 </a>
+</div>
+</div>
+
+<!-- CARD: Python for Data Analysis -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="bi-analytics" data-keywords="python data analysis pandas numpy matplotlib seaborn jupyter eda beginner analyst" data-level="foundational" data-mode="hybrid" data-schedule="weekend">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">8 WEEKS • FOUNDATIONAL</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Online + Offline</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">Python for Data Analysis</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">Learn Python from zero for data work: cleaning, transforming, analysing and visualising real business datasets in notebooks.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">schedule</span><span>4 hrs/wk live</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">dataset</span><span>8 Case Studies</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Python</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Pandas</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">NumPy</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Matplotlib</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Jupyter</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=python-for-data-analysis" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="python-for-data-analysis" href="/contact?service=online-courses&amp;course=python-for-data-analysis" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
+</div>
+</div>
+
+<!-- CARD: Excel &amp; Tableau for Data Analytics -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="bi-analytics" data-keywords="excel tableau data analytics analyst dashboard power query pivot statistics visualization" data-level="foundational" data-mode="offline" data-schedule="weekend">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">8 WEEKS • FOUNDATIONAL</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Offline · Mumbai</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">Excel &amp; Tableau for Data Analytics</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">Classroom programme for aspiring analysts: advanced Excel, Power Query, statistics basics and interactive Tableau dashboards.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">groups</span><span>Weekend classroom</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">dashboard</span><span>5 Dashboards</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Advanced Excel</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Power Query</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Tableau</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Statistics</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=excel-tableau-for-data-analytics" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="excel-tableau-for-data-analytics" href="/contact?service=online-courses&amp;course=excel-tableau-for-data-analytics" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
+</div>
+</div>
+
+<!-- CARD: Data Science &amp; Machine Learning -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="ai-ml" data-keywords="data science machine learning ml statistics python scikit-learn xgboost mlflow deep learning predictive" data-level="intermediate" data-mode="online" data-schedule="weekend">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">20 WEEKS • INTERMEDIATE</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Live Online</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">Data Science &amp; Machine Learning</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">Statistics, machine learning and model deployment on real business datasets, from exploratory analysis to production models.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">schedule</span><span>6 hrs/wk live</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">insights</span><span>6 ML Projects</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Python</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">scikit-learn</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Statistics</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">XGBoost</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">MLflow</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=data-science-machine-learning" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-science-machine-learning" href="/contact?service=online-courses&amp;course=data-science-machine-learning" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
+</div>
+</div>
+
+<!-- CARD: Databricks &amp; PySpark Mastery -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="data-engineering" data-keywords="databricks pyspark spark delta lake lakehouse unity catalog big data engineering" data-level="intermediate" data-mode="online" data-schedule="weekday">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">10 WEEKS • INTERMEDIATE</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Live Online</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">Databricks &amp; PySpark Mastery</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">Build lakehouse pipelines on Databricks: PySpark transformations, Delta Lake, workflows, Unity Catalog and performance tuning.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">schedule</span><span>6 hrs/wk live</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">layers</span><span>3 Lakehouse Builds</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Databricks</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">PySpark</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Delta Lake</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Unity Catalog</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=databricks-pyspark-mastery" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="databricks-pyspark-mastery" href="/contact?service=online-courses&amp;course=databricks-pyspark-mastery" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
+</div>
+</div>
+
+<!-- CARD: Snowflake &amp; dbt: Modern Data Stack -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="data-engineering" data-keywords="snowflake dbt airflow analytics engineering modern data stack sql elt data modeling" data-level="intermediate" data-mode="hybrid" data-schedule="weekday">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">8 WEEKS • INTERMEDIATE</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Online + Offline</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">Snowflake &amp; dbt: Modern Data Stack</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">Model, test and ship analytics-ready data with Snowflake and dbt, orchestrated with Airflow, the way analytics engineers work.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">schedule</span><span>5 hrs/wk live</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">account_tree</span><span>2 dbt Projects</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Snowflake</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">dbt</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Airflow</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">SQL</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=snowflake-dbt-modern-data-stack" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="snowflake-dbt-modern-data-stack" href="/contact?service=online-courses&amp;course=snowflake-dbt-modern-data-stack" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
+</div>
+</div>
+
+<!-- CARD: Microsoft Fabric Data Engineer -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="cloud-infra" data-keywords="microsoft fabric onelake lakehouse warehouse data factory dp-700 dp-600 azure data engineer" data-level="intermediate" data-mode="online" data-schedule="weekend">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">10 WEEKS • INTERMEDIATE</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Live Online</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">Microsoft Fabric Data Engineer</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">End-to-end analytics on Microsoft Fabric: OneLake, lakehouses, warehouses, pipelines and real-time analytics, with DP-700 exam prep.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">schedule</span><span>6 hrs/wk live</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">verified</span><span>DP-700 Prep</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Microsoft Fabric</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">OneLake</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Data Factory</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Spark</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">KQL</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=microsoft-fabric-data-engineer" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="microsoft-fabric-data-engineer" href="/contact?service=online-courses&amp;course=microsoft-fabric-data-engineer" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
+</div>
+</div>
+
+<!-- CARD: AWS Data Engineering -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="cloud-infra" data-keywords="aws data engineering s3 glue redshift athena kinesis emr cloud data pipelines" data-level="intermediate" data-mode="online" data-schedule="weekday">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">12 WEEKS • INTERMEDIATE</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Live Online</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">AWS Data Engineering</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">Design batch and streaming data pipelines on AWS with S3, Glue, Redshift, Athena and Kinesis, aligned to the AWS Data Engineer Associate exam.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">schedule</span><span>6 hrs/wk live</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">cloud</span><span>AWS Labs</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">S3</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">AWS Glue</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Redshift</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Athena</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Kinesis</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=aws-data-engineering" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="aws-data-engineering" href="/contact?service=online-courses&amp;course=aws-data-engineering" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
+</div>
+</div>
+
+<!-- CARD: Data Interview &amp; Placement Bootcamp -->
+<div class="program-card group flex flex-col justify-between bg-surface-container-lowest rounded-2xl border border-[#123c32]/12 p-8 shadow-[0_2px_16px_rgba(18,60,50,0.04)] hover:shadow-[0_16px_36px_rgba(18,60,50,0.08)] hover:border-primary/40 transition-all duration-300" data-domain="placement" data-keywords="data interview placement preparation sql python case study mock interview analyst engineer scientist fresher" data-level="foundational" data-mode="hybrid" data-schedule="weekday">
+<div class="space-y-5">
+<div class="flex items-center justify-between text-xs gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-primary font-semibold uppercase tracking-wider text-[11px]">6 WEEKS • FOUNDATIONAL</span>
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-accent-gold"></span> Online + Offline</span>
+</div>
+<div>
+<h3 class="font-serif text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">Data Interview &amp; Placement Bootcamp</h3>
+<p class="font-sans text-sm text-on-surface-variant mt-3 leading-relaxed">Crack data analyst, data engineer and data scientist interviews: SQL and Python rounds, case studies, data modelling and HR rounds.</p>
+</div>
+<div class="grid grid-cols-2 gap-2 p-3 bg-surface-container-low rounded-xl text-xs text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">schedule</span><span>5 hrs/wk live</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">record_voice_over</span><span>5 Mock Rounds</span></div></div>
+<div class="space-y-2 pt-1">
+<div class="text-[11px] uppercase tracking-wider text-secondary font-semibold">Tech Stack</div>
+<div class="flex flex-wrap gap-1.5"><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">SQL Rounds</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Python Rounds</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Case Studies</span><span class="px-2.5 py-1 rounded-md bg-secondary-fixed/50 text-primary font-mono text-xs font-medium">Data Modelling</span></div>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#123c32]/10 space-y-4">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-on-surface font-medium"><span class="material-symbols-outlined text-accent-gold text-base">calendar_today</span> Next Batch: January 2027</span>
+<a class="text-primary hover:text-accent-gold font-medium inline-flex items-center gap-0.5" href="/contact?service=online-courses&amp;course=data-interview-placement-bootcamp" target="_top">Syllabus <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-surface font-medium text-sm hover:bg-[#1b4d41] transition-all" data-path="data-interview-placement-bootcamp" href="/contact?service=online-courses&amp;course=data-interview-placement-bootcamp" target="_top"><span>Enquire About This Course</span><span class="material-symbols-outlined text-base">arrow_forward</span></a>
 </div>
 </div>
 </div>
@@ -646,7 +852,7 @@
 </div>
 </div>
 <div class="pt-6 mt-6 border-t border-surface/20 relative z-10">
-<a class="inline-flex items-center text-accent-gold font-semibold text-sm hover:text-surface gap-1 transition-colors" data-path="data-engineering-bootcamp" href="#">
+<a class="inline-flex items-center text-accent-gold font-semibold text-sm hover:text-surface gap-1 transition-colors" data-path="data-engineering-bootcamp" href="/programs" target="_top">
 <span>Explore Engineering Route</span>
 <span class="material-symbols-outlined text-sm">arrow_forward</span>
 </a>
@@ -844,7 +1050,7 @@
 <div>
 <div class="font-serif text-base text-surface font-semibold mb-4">Curriculums</div>
 <ul class="space-y-2.5 text-sm text-surface/75">
-<li><a class="hover:text-surface hover:underline transition-colors" data-path="data-engineering-bootcamp" href="#">Data Engineering Bootcamp</a></li>
+<li><a class="hover:text-surface hover:underline transition-colors" data-path="data-engineering-bootcamp" href="/programs" target="_top">Data Engineering Bootcamp</a></li>
 <li><a class="hover:text-surface hover:underline transition-colors" data-path="data-analytics-power-bi" href="#">Data Analytics &amp; Power BI</a></li>
 <li><a class="hover:text-surface hover:underline transition-colors" data-path="azure-data-engineer" href="#">Azure Data Engineer (DP-203)</a></li>
 <li><a class="hover:text-surface hover:underline transition-colors" data-path="ai-fundamentals" href="#">AI &amp; LLM Engineering</a></li>
@@ -854,11 +1060,11 @@
 <div>
 <div class="font-serif text-base text-surface font-semibold mb-4">Academy</div>
 <ul class="space-y-2.5 text-sm text-surface/75">
-<li><a class="hover:text-surface hover:underline transition-colors" data-path="outcomes" href="#">Placement Outcomes</a></li>
+<li><a class="hover:text-surface hover:underline transition-colors" data-path="outcomes" href="/#stories" target="_top">Placement Outcomes</a></li>
 <li><a class="hover:text-surface hover:underline transition-colors" data-path="curriculum-standard" href="#">Curriculum Standard</a></li>
-<li><a class="hover:text-surface hover:underline transition-colors" data-path="about" href="#">About Swayambhu</a></li>
-<li><a class="hover:text-surface hover:underline transition-colors" data-path="student-stories" href="#">Student Stories</a></li>
-<li><a class="hover:text-surface hover:underline transition-colors" data-path="contact" href="/book-a-call" target="_top">Contact &amp; Admissions</a></li>
+<li><a class="hover:text-surface hover:underline transition-colors" data-path="about" href="/#why" target="_top">About Swayambhu</a></li>
+<li><a class="hover:text-surface hover:underline transition-colors" data-path="student-stories" href="/#stories" target="_top">Student Stories</a></li><li><a class="hover:text-surface hover:underline transition-colors" data-path="services" href="/services" target="_top">Services</a></li><li><a class="hover:text-surface hover:underline transition-colors" data-path="companies" href="/#companies" target="_top">Companies</a></li>
+<li><a class="hover:text-surface hover:underline transition-colors" data-path="contact" href="/contact" target="_top">Contact &amp; Admissions</a></li>
 </ul>
 </div>
 <div>
@@ -881,7 +1087,7 @@
 </div>
 </div>
 <div class="pt-8 border-t border-surface/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-surface/60">
-<p>© 2025 Swayambhu Academy. All rights reserved.</p>
+<p>© 2026 Swayambhu Academy. All rights reserved.</p>
 <div class="flex items-center gap-6">
 <a class="hover:text-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a>
 <a class="hover:text-surface transition-colors" data-path="terms-of-service" href="#">Terms of Service</a>
@@ -904,6 +1110,8 @@
       let currentDomain = 'all';
       let currentSchedule = 'all';
       let currentSearch = '';
+      let currentMode = 'all';
+      const modeSelect = document.getElementById('mode-select');
 
       function applyFilters() {
         let visibleCount = 0;
@@ -916,11 +1124,13 @@
 
           const matchDomain = currentDomain === 'all' || cardDomain === currentDomain;
           const matchSchedule = currentSchedule === 'all' || cardSchedule === currentSchedule;
+          const cardMode = card.getAttribute('data-mode');
+          const matchMode = currentMode === 'all' || cardMode === currentMode;
           const matchSearch = currentSearch === '' || 
                               cardKeywords.includes(currentSearch) || 
                               cardTitle.includes(currentSearch);
 
-          if (matchDomain && matchSchedule && matchSearch) {
+          if (matchDomain && matchSchedule && matchMode && matchSearch) {
             card.classList.remove('hidden');
             visibleCount++;
           } else {
@@ -957,6 +1167,13 @@
         });
       }
 
+      if (modeSelect) {
+        modeSelect.addEventListener('change', (e) => {
+          currentMode = e.target.value;
+          applyFilters();
+        });
+      }
+
       // Search input
       if (searchInput) {
         searchInput.addEventListener('input', (e) => {
@@ -982,6 +1199,8 @@
           currentSearch = '';
           currentSchedule = 'all';
           if (scheduleSelect) scheduleSelect.value = 'all';
+          currentMode = 'all';
+          if (modeSelect) modeSelect.value = 'all';
           domainBtns[0].click();
         });
       }
@@ -1005,4 +1224,4 @@
       });
     })();
   </script>
-</body></html>
+<script src="/stitch/site-nav.js"></script></body></html>

@@ -1,0 +1,18 @@
+/* Shared responsive overrides for the Stitch pages (phone, tablet, laptop). */
+html { -webkit-text-size-adjust: 100%; }
+img, svg, video { max-width: 100%; }
+body { overflow-x: hidden; }
+@media (max-width: 639px) {
+  .text-display-lg { font-size: 38px !important; line-height: 46px !important; }
+  .text-headline-lg { font-size: 30px !important; line-height: 38px !important; }
+  .text-headline-md { font-size: 23px !important; line-height: 31px !important; }
+  input, select, textarea { font-size: 16px !important; } /* stops iOS zooming into fields */
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .text-display-lg { font-size: 46px !important; line-height: 54px !important; }
+  .text-headline-lg { font-size: 34px !important; line-height: 42px !important; }
+}
+@media (pointer: coarse) {
+  main a.group.inline-flex:not([class*="py-"]) { padding-top: 10px; padding-bottom: 10px; }
+  .quick-search-tag, .filter-domain-btn { min-height: 36px; }
+}
