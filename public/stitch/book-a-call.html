@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_standard" name="shell-type"/>
+<title>Book a Free Career Call | Swayambhu Academy</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Manrope:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #f7f4ed;
+        color: #121713;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container": "#ebefe8",
+            "tertiary": "#2d1d00",
+            "tertiary-fixed-dim": "#f5bd58",
+            "surface-container-lowest": "#ffffff",
+            "background": "#f7f4ed",
+            "on-surface-variant": "#414845",
+            "on-tertiary-fixed-variant": "#5f4100",
+            "secondary": "#3e665a",
+            "surface-bright": "#f7f4ed",
+            "outline": "#717975",
+            "surface": "#f7f4ed",
+            "secondary-fixed": "#dde8df",
+            "surface-container-high": "#e2eae1",
+            "on-error-container": "#93000a",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "primary-container": "#123c32",
+            "on-primary": "#ffffff",
+            "surface-dim": "#d7dbd4",
+            "on-background": "#121713",
+            "on-primary-fixed": "#002019",
+            "surface-container-highest": "#dfe4dd",
+            "primary-fixed-dim": "#a5cfc1",
+            "on-tertiary": "#ffffff",
+            "primary": "#123c32",
+            "inverse-on-surface": "#edf2eb",
+            "inverse-surface": "#121713",
+            "on-secondary-fixed-variant": "#24332c",
+            "outline-variant": "#d3dbd5",
+            "inverse-primary": "#a5cfc1",
+            "secondary-container": "#dde8df",
+            "error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#264e43",
+            "surface-variant": "#dfe4dd",
+            "on-tertiary-fixed": "#271900",
+            "on-surface": "#121713",
+            "on-secondary-container": "#123c32",
+            "tertiary-container": "#483100",
+            "surface-tint": "#123c32",
+            "tertiary-fixed": "#fef3c7",
+            "primary-fixed": "#c0ecdd",
+            "on-secondary-fixed": "#123c32",
+            "secondary-fixed-dim": "#bec9c1",
+            "on-tertiary-container": "#d9a441",
+            "on-error": "#ffffff",
+            "on-primary-container": "#d9a441",
+            "surface-container-low": "#f2eee5",
+            "saffron": "#d9a441",
+            "saffron-dark": "#b88328",
+            "forest": "#123c32",
+            "forest-dark": "#0b261f"
+          },
+          fontFamily: {
+            "serif": ["Playfair Display", "Georgia", "serif"],
+            "sans": ["Manrope", "sans-serif"],
+            "body": ["Manrope", "sans-serif"],
+            "code": ["JetBrains Mono", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-surface font-sans text-on-surface antialiased selection:bg-secondary-fixed selection:text-forest">
+<!-- Header Navigation (Matching Home SCREEN_3 Editorial Aesthetic) -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#f7f4ed]/90 backdrop-blur-md border-b border-outline-variant/50">
+<div class="h-20 max-w-7xl mx-auto px-6 flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3 group" data-path="home" href="/" target="_top">
+<img alt="Swayambhu Academy Logo" class="h-9 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrDwZECXPPXeeQztwY7AGe9FhMfRYm2WsSzrQZhK9aEco7wwhD8nHNw2nZ7EU7FEAijncriovhyXhlsLuUFQ2Wwyr_5Guvx8X6BnCXpXKHFbHGauIj9qqC5DA2scoRrW76jwhnTARhf6qSA1XlGUsinr6lg-sDymOqorSWX3ccp66WS48BZUFkCu5sNiTLVdSR-Is40jvv3uMmk7urumQ48S09otF8nFznPFpjrM7aho"/>
+<span class="font-serif text-xl tracking-tight text-forest font-semibold">Swayambhu <span class="font-sans text-saffron-dark font-semibold text-lg">Academy</span></span>
+</a>
+</div>
+<nav class="hidden lg:flex items-center gap-1" data-active-classes="bg-secondary-fixed text-forest font-semibold rounded-lg">
+<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="programs" href="/programs" target="_top">Programs</a>
+<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="outcomes" href="#">Outcomes</a>
+<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="why-us" href="#">Why Us</a>
+<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="student-stories" href="#">Student Stories</a>
+<a class="px-3.5 py-2 rounded-lg text-sm text-on-surface-variant hover:text-forest hover:bg-surface-container-high transition-colors font-medium" data-path="about" href="#">About</a>
+<a aria-current="page" class="px-3.5 py-2 rounded-lg text-sm bg-secondary-fixed text-forest font-semibold transition-colors" data-path="contact" href="/book-a-call" target="_top">Contact &amp; Book</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center text-sm font-medium text-forest hover:text-saffron-dark px-3 py-2 transition-colors" data-path="sign-in" href="#">Sign In</a>
+<a class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-semibold bg-forest text-[#f7f4ed] hover:bg-forest-dark border border-forest transition-all shadow-sm" data-path="book-free-career-call" href="/book-a-call" target="_top">
+          Book a Free Career Call
+        </a>
+</div>
+</div>
+</header>
+<main class="w-full pt-20 bg-surface min-h-screen">
+<div class="flex flex-col w-full">
+<!-- Editorial Header Section -->
+<section class="max-w-7xl mx-auto px-6 pt-12 pb-6 w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-outline-variant/60">
+<div class="max-w-3xl space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-fixed text-forest text-xs font-semibold tracking-wider uppercase font-code">
+<span class="w-2 h-2 rounded-full bg-saffron animate-pulse"></span>
+              1-ON-1 TECHNICAL CAREER DIAGNOSTIC
+            </div>
+<h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-forest font-medium tracking-tight leading-[1.15]">
+              Let’s map your IT <span class="italic text-saffron-dark font-serif">career path.</span>
+</h1>
+<p class="font-sans text-base sm:text-lg text-on-surface-variant max-w-2xl leading-relaxed">
+              Get personalized guidance from experienced IT practitioners. We'll review your background, evaluate career goals, and recommend the right roadmap for you.
+            </p>
+</div>
+<!-- Editorial Live Status Capsule -->
+<div class="flex flex-col items-start md:items-end gap-1.5 p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/80 shadow-sm shrink-0">
+<div class="flex items-center gap-2 text-forest text-sm font-semibold">
+<span class="material-symbols-outlined text-saffron-dark text-lg" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span>Next Available Slot: <span class="text-saffron-dark font-bold underline decoration-saffron/40 underline-offset-4">Today, 7:30 PM IST</span></span>
+</div>
+<p class="text-xs text-on-surface-variant flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Avg. WhatsApp response within 15 minutes
+            </p>
+</div>
+</div>
+<!-- Trust Proof Strip (Warm Editorial Style) -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 py-6 text-on-surface">
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/80 border border-outline-variant/60 shadow-xs">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-forest">
+<span class="material-symbols-outlined text-xl">school</span>
+</div>
+<div>
+<div class="font-serif text-xl font-bold text-forest leading-none">1,000+</div>
+<div class="text-xs text-on-surface-variant mt-1 font-medium">Learners Guided</div>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/80 border border-outline-variant/60 shadow-xs">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-forest">
+<span class="material-symbols-outlined text-xl">hub</span>
+</div>
+<div>
+<div class="font-serif text-xl font-bold text-forest leading-none">10 Industry Tracks</div>
+<div class="text-xs text-on-surface-variant mt-1 font-medium">Data &amp; Cloud Programs</div>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/80 border border-outline-variant/60 shadow-xs">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-forest">
+<span class="material-symbols-outlined text-xl">sentiment_satisfied</span>
+</div>
+<div>
+<div class="font-serif text-xl font-bold text-forest leading-none">0 Pushy Calls</div>
+<div class="text-xs text-on-surface-variant mt-1 font-medium">Strict Mentorship Only</div>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/80 border border-outline-variant/60 shadow-xs">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-forest">
+<span class="material-symbols-outlined text-xl">verified</span>
+</div>
+<div>
+<div class="font-serif text-xl font-bold text-forest leading-none">100% Free</div>
+<div class="text-xs text-on-surface-variant mt-1 font-medium">30-Min Diagnostic</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content: Editorial 2-Column Section -->
+<section class="max-w-7xl mx-auto px-6 py-6 w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- LEFT COLUMN: Multi-Step Diagnostic Form (7 Cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-2xl p-6 sm:p-9 border border-outline-variant/80 shadow-sm relative overflow-hidden">
+<!-- Stepper Header -->
+<div class="mb-8 pb-6 border-b border-outline-variant/40">
+<div class="flex items-center justify-between text-xs tracking-wider uppercase font-code mb-3">
+<span class="text-forest font-bold" id="step-count-label">STEP 1 OF 4</span>
+<span class="text-on-surface-variant font-medium" id="step-title-label">PERSONAL CONTACT</span>
+</div>
+<!-- Progress Track -->
+<div class="grid grid-cols-4 gap-2">
+<div class="h-1.5 rounded-full bg-forest transition-all" id="prog-bar-1"></div>
+<div class="h-1.5 rounded-full bg-surface-container-high transition-all" id="prog-bar-2"></div>
+<div class="h-1.5 rounded-full bg-surface-container-high transition-all" id="prog-bar-3"></div>
+<div class="h-1.5 rounded-full bg-surface-container-high transition-all" id="prog-bar-4"></div>
+</div>
+<!-- Step Labels -->
+<div class="flex items-center justify-between mt-3 text-xs font-sans text-on-surface-variant hidden sm:flex">
+<span class="font-bold text-forest" id="step-tag-1">1. Personal Info</span>
+<span class="text-outline" id="step-tag-2">2. Background</span>
+<span class="text-outline" id="step-tag-3">3. Goal &amp; Program</span>
+<span class="text-outline" id="step-tag-4">4. Time Slot</span>
+</div>
+</div>
+<!-- The Dynamic Interactive Form -->
+<form class="space-y-6" id="career-form" onsubmit="event.preventDefault(); nextStep();">
+<!-- STEP 1: Personal Information -->
+<div class="space-y-5" id="step-pane-1">
+<div>
+<h2 class="font-serif text-2xl font-semibold text-forest">Who is this diagnostic consultation for?</h2>
+<p class="text-sm text-on-surface-variant mt-1">We'll use these coordinates to send calendar invitations and diagnostic study packets.</p>
+</div>
+<div class="space-y-4 pt-1">
+<div>
+<label class="block text-sm font-semibold text-forest mb-1.5" for="fullName">
+                      Full Name <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-lg">person</span>
+<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="fullName" placeholder="e.g. Rahul Sharma" required="" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-forest mb-1.5" for="email">
+                      Email Address <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-lg">mail</span>
+<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="email" placeholder="e.g. rahul.sharma@example.com" required="" type="email"/>
+</div>
+<p class="text-xs text-on-surface-variant mt-1.5">Meeting room invite &amp; preparation notes will be sent here.</p>
+</div>
+<div>
+<label class="block text-sm font-semibold text-forest mb-1.5" for="phone">
+                      Mobile Number / WhatsApp Number <span class="text-error">*</span>
+</label>
+<div class="relative flex items-center">
+<div class="absolute left-3.5 flex items-center gap-1.5 text-on-surface-variant font-code text-xs select-none">
+<span class="material-symbols-outlined text-forest text-base">chat</span>
+<span>+91</span>
+</div>
+<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-20 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="phone" placeholder="98671 06569" required="" type="tel"/>
+</div>
+<p class="text-xs text-on-surface-variant mt-1.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-forest">check_circle</span> Automated WhatsApp ping sent 15 mins prior to call.
+                    </p>
+</div>
+</div>
+</div>
+<!-- STEP 2: Current Background -->
+<div class="space-y-5 hidden" id="step-pane-2">
+<div>
+<h2 class="font-serif text-2xl font-semibold text-forest">Your professional baseline</h2>
+<p class="text-sm text-on-surface-variant mt-1">This helps our mentor calibrate industry expectations and customize your transition roadmap.</p>
+</div>
+<div class="space-y-4 pt-1">
+<div>
+<span class="block text-sm font-semibold text-forest mb-2">Current Career Status <span class="text-error">*</span></span>
+<div class="space-y-2.5">
+<label class="flex items-center gap-3 p-3.5 rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/40 transition cursor-pointer group">
+<input checked="" class="w-4 h-4 text-forest accent-forest focus:ring-forest" name="currentStatus" type="radio" value="College Student / Fresh Graduate"/>
+<div class="flex-1">
+<div class="text-sm font-semibold text-forest">College Student / Fresh Graduate</div>
+<div class="text-xs text-on-surface-variant">Looking for a verified launchpad into modern Data &amp; Cloud engineering</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-forest text-xl">school</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/40 transition cursor-pointer group">
+<input class="w-4 h-4 text-forest accent-forest focus:ring-forest" name="currentStatus" type="radio" value="Non-IT Working Professional"/>
+<div class="flex-1">
+<div class="text-sm font-semibold text-forest">Non-IT Working Professional</div>
+<div class="text-xs text-on-surface-variant">Switching from Operations, Mechanical, BPO, Sales, Civil, or Teaching</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-forest text-xl">swap_horiz</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/40 transition cursor-pointer group">
+<input class="w-4 h-4 text-forest accent-forest focus:ring-forest" name="currentStatus" type="radio" value="IT Professional wanting to Upskill"/>
+<div class="flex-1">
+<div class="text-sm font-semibold text-forest">IT Engineer wanting to Upskill</div>
+<div class="text-xs text-on-surface-variant">Currently in QA, Support, or Legacy Dev seeking Databricks, PySpark &amp; Azure</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-forest text-xl">trending_up</span>
+</label>
+</div>
+</div>
+<div>
+<span class="block text-sm font-semibold text-forest mb-2">Total Work Experience</span>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<label class="p-3 text-center rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/60 transition cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-[#f7f4ed] has-[:checked]:border-forest">
+<input checked="" class="sr-only" name="experience" type="radio" value="0 yrs / Fresher"/>
+<span class="text-sm font-bold block">0 yrs</span>
+<span class="text-xs opacity-80">Fresher</span>
+</label>
+<label class="p-3 text-center rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/60 transition cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-[#f7f4ed] has-[:checked]:border-forest">
+<input class="sr-only" name="experience" type="radio" value="1-3 yrs"/>
+<span class="text-sm font-bold block">1–3 yrs</span>
+<span class="text-xs opacity-80">Early Stage</span>
+</label>
+<label class="p-3 text-center rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/60 transition cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-[#f7f4ed] has-[:checked]:border-forest">
+<input class="sr-only" name="experience" type="radio" value="3-5 yrs"/>
+<span class="text-sm font-bold block">3–5 yrs</span>
+<span class="text-xs opacity-80">Mid Level</span>
+</label>
+<label class="p-3 text-center rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/60 transition cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-[#f7f4ed] has-[:checked]:border-forest">
+<input class="sr-only" name="experience" type="radio" value="5+ yrs"/>
+<span class="text-sm font-bold block">5+ yrs</span>
+<span class="text-xs opacity-80">Senior / Lead</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- STEP 3: Career Goal & Program -->
+<div class="space-y-5 hidden" id="step-pane-3">
+<div>
+<h2 class="font-serif text-2xl font-semibold text-forest">Target role &amp; program focus</h2>
+<p class="text-sm text-on-surface-variant mt-1">Select the domain where you'd like the mentor to benchmark your capabilities.</p>
+</div>
+<div class="space-y-4 pt-1">
+<div>
+<label class="block text-sm font-semibold text-forest mb-1.5" for="programSelect">
+                      Target Role / Program Track <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-lg">hub</span>
+<select class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-10 py-3.5 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest appearance-none font-medium" id="programSelect" required="">
+<option value="Data Engineering Bootcamp (PySpark, Databricks, Fabric)">Data Engineering Bootcamp (PySpark, Databricks, Fabric)</option>
+<option value="Data Analytics &amp; Power BI Mastery">Data Analytics &amp; Power BI Mastery</option>
+<option value="Microsoft Azure Data Engineer (DP-203)">Microsoft Azure Data Engineer (DP-203)</option>
+<option value="Applied AI Fundamentals &amp; LLM Orchestration">Applied AI Fundamentals &amp; LLM Orchestration</option>
+<option value="End-to-End SQL &amp; Enterprise Database Design">End-to-End SQL &amp; Enterprise Database Design</option>
+<option value="Not Sure — Need Mentor Advice on Highest ROI Track">I'm Not Sure — I Want Mentor Advice on Highest ROI Track</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-forest mb-1.5" for="careerTargetNote">
+                      Primary Goal or Urgent Challenge (Optional)
+                    </label>
+<textarea class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl p-3.5 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest resize-none leading-relaxed" id="careerTargetNote" placeholder="e.g. Current CTC is 4.5 LPA in QA; looking to transition into a Cloud Data Engineer position within 6 months." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- STEP 4: Preferred Time Slot -->
+<div class="space-y-5 hidden" id="step-pane-4">
+<div>
+<h2 class="font-serif text-2xl font-semibold text-forest">When would you like to speak?</h2>
+<p class="text-sm text-on-surface-variant mt-1">Sessions are conducted 1:1 via Google Meet video call or phone call.</p>
+</div>
+<div class="space-y-4 pt-1">
+<div>
+<span class="block text-sm font-semibold text-forest mb-2">Preferred Consultation Medium</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-center gap-3 p-3.5 rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/40 transition cursor-pointer has-[:checked]:border-forest has-[:checked]:bg-secondary-fixed/60">
+<input checked="" class="w-4 h-4 text-forest accent-forest" name="sessionMode" type="radio" value="Google Meet Video"/>
+<div class="flex-1">
+<div class="text-sm font-semibold text-forest">Google Meet Video</div>
+<div class="text-xs text-on-surface-variant">Recommended for screen share &amp; resume check</div>
+</div>
+<span class="material-symbols-outlined text-forest text-2xl">videocam</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/40 transition cursor-pointer has-[:checked]:border-forest has-[:checked]:bg-secondary-fixed/60">
+<input class="w-4 h-4 text-forest accent-forest" name="sessionMode" type="radio" value="Direct Phone Call"/>
+<div class="flex-1">
+<div class="text-sm font-semibold text-forest">Direct Phone Call</div>
+<div class="text-xs text-on-surface-variant">Audio conversation on your WhatsApp mobile</div>
+</div>
+<span class="material-symbols-outlined text-forest text-2xl">call</span>
+</label>
+</div>
+</div>
+<div>
+<span class="block text-sm font-semibold text-forest mb-2">Preferred Day &amp; Time Window</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-center gap-3 p-3.5 rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/40 transition cursor-pointer has-[:checked]:border-forest has-[:checked]:bg-secondary-fixed/60">
+<input checked="" class="w-4 h-4 text-forest accent-forest" name="timeSlot" type="radio" value="Weekday Evening (7:00 PM – 9:00 PM IST)"/>
+<div class="flex-1">
+<div class="text-sm font-semibold text-forest">Weekday Evening</div>
+<div class="text-xs text-on-surface-variant">Mon–Fri: 7:00 PM – 9:00 PM IST</div>
+</div>
+<span class="material-symbols-outlined text-saffron-dark text-xl">nights_stay</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-xl border border-outline-variant bg-[#fdfbf7] hover:bg-secondary-fixed/40 transition cursor-pointer has-[:checked]:border-forest has-[:checked]:bg-secondary-fixed/60">
+<input class="w-4 h-4 text-forest accent-forest" name="timeSlot" type="radio" value="Weekend Afternoon (11:00 AM – 4:00 PM IST)"/>
+<div class="flex-1">
+<div class="text-sm font-semibold text-forest">Weekend Afternoon</div>
+<div class="text-xs text-on-surface-variant">Sat–Sun: 11:00 AM – 4:00 PM IST</div>
+</div>
+<span class="material-symbols-outlined text-saffron-dark text-xl">wb_sunny</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Success Confirmation Screen -->
+<div class="space-y-6 py-6 text-center hidden" id="step-pane-success">
+<div class="w-16 h-16 bg-secondary-fixed text-forest rounded-full flex items-center justify-center mx-auto shadow-sm">
+<span class="material-symbols-outlined text-3xl font-bold">check_circle</span>
+</div>
+<div class="space-y-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-forest font-code text-xs font-bold tracking-wider">
+                    APPOINTMENT RESERVED
+                  </span>
+<h2 class="font-serif text-3xl font-semibold text-forest">Your Career Session is Confirmed!</h2>
+<p class="text-sm text-on-surface-variant max-w-md mx-auto leading-relaxed">
+                    We've emailed your Google Meet link and prep sheet, and notified our counseling desk on WhatsApp. A mentor will reach out at your chosen slot.
+                  </p>
+</div>
+<div class="p-5 bg-surface-container-low border border-outline-variant rounded-xl max-w-md mx-auto text-left space-y-2.5">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span>Assigned Mentor Track:</span>
+<span class="font-bold text-forest">Data Engineering / Azure</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span>Session Duration:</span>
+<span class="font-bold text-forest">30 Minutes (1-on-1)</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span>Preparation Needed:</span>
+<span class="font-bold text-saffron-dark">Keep your resume/LinkedIn handy</span>
+</div>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold bg-forest text-[#f7f4ed] hover:bg-forest-dark transition shadow-sm" href="https://wa.me/919867106569" target="_blank">
+<span class="material-symbols-outlined text-lg">chat</span>
+<span>Confirm Instantly via WhatsApp (+91 98671 06569)</span>
+</a>
+</div>
+</div>
+<!-- Form Navigation Action Controls -->
+<div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-outline-variant/40" id="form-actions-bar">
+<button class="w-full sm:w-auto px-5 py-3 rounded-full text-sm font-semibold text-on-surface-variant hover:text-forest hover:bg-surface-container transition-colors hidden flex items-center justify-center gap-1.5" id="prev-btn" onclick="prevStep()" type="button">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+<span>Previous</span>
+</button>
+<div class="w-full sm:w-auto sm:ml-auto flex items-center">
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full text-sm font-semibold bg-forest text-[#f7f4ed] hover:bg-forest-dark shadow-sm hover:shadow transition-all group" id="next-btn" type="submit">
+<span id="next-btn-text">Continue to Step 2</span>
+<span class="material-symbols-outlined text-lg group-hover:translate-x-0.5 transition-transform" id="next-btn-icon">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Editorial Reassurance Micro-Copy -->
+<div class="pt-1 flex items-center justify-center gap-2 text-center text-on-surface-variant text-xs" id="trust-footer">
+<span class="material-symbols-outlined text-saffron-dark text-base">lock</span>
+<span>100% Free consultation. Zero pressure or sales push. Honest technical mentorship only.</span>
+</div>
+</form>
+</div>
+<!-- RIGHT COLUMN: Warm Editorial Contact & Reassurance Panel (5 Cols) -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Instant WhatsApp Direct Action Banner -->
+<div class="rounded-2xl p-6 bg-secondary-fixed/70 border border-outline-variant relative overflow-hidden">
+<div class="flex items-start justify-between gap-4">
+<div class="space-y-1">
+<span class="font-code text-xs uppercase tracking-wider text-forest font-bold">Fastest Response</span>
+<h3 class="font-serif text-xl font-bold text-forest">Prefer texting right now?</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                    Skip the form and chat with our senior counseling desk directly on WhatsApp.
+                  </p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-forest text-[#f7f4ed] flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-2xl">chat</span>
+</div>
+</div>
+<div class="mt-4">
+<a class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full text-sm font-semibold bg-forest text-[#f7f4ed] hover:bg-forest-dark transition-all shadow-xs" href="https://wa.me/919867106569?text=Hello%20Swayambhu%20Academy,%20I%20would%20like%20to%20book%20a%20free%20career%20call%20and%20discuss%20the%20curriculum." target="_blank">
+<span class="material-symbols-outlined text-lg">forum</span>
+<span>Chat Instantly on WhatsApp (+91 98671 06569)</span>
+</a>
+</div>
+</div>
+<!-- Academy Direct Coordinates Card -->
+<div class="rounded-2xl p-6 bg-surface-container-lowest border border-outline-variant/80 shadow-sm space-y-5">
+<div class="flex items-center gap-3 pb-3 border-b border-outline-variant/40">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-forest">
+<span class="material-symbols-outlined text-xl">domain</span>
+</div>
+<div>
+<h3 class="font-serif text-lg font-bold text-forest">Academy Direct Coordinates</h3>
+<p class="text-xs text-on-surface-variant font-medium">Mumbai Headquarters &amp; Virtual Lab</p>
+</div>
+</div>
+<div class="space-y-3.5 text-xs">
+<div class="flex items-start gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-saffron-dark text-lg mt-0.5">location_on</span>
+<div>
+<span class="text-xs font-bold text-forest block">Academy Location</span>
+<span>Mumbai, Maharashtra, India (Hybrid Learning &amp; Online Cohorts)</span>
+</div>
+</div>
+<div class="flex items-start gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-saffron-dark text-lg mt-0.5">phone_in_talk</span>
+<div>
+<span class="text-xs font-bold text-forest block">Direct Helpline / WhatsApp</span>
+<a class="text-forest hover:text-saffron-dark font-code font-semibold transition-colors" href="tel:+919867106569">+91 98671 06569</a>
+</div>
+</div>
+<div class="flex items-start gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-saffron-dark text-lg mt-0.5">mail</span>
+<div>
+<span class="text-xs font-bold text-forest block">Official Mentorship Desk</span>
+<a class="text-forest hover:text-saffron-dark font-medium transition-colors" href="mailto:academyswayambhu@gmail.com">academyswayambhu@gmail.com</a>
+</div>
+</div>
+<div class="flex items-start gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-saffron-dark text-lg mt-0.5">schedule</span>
+<div>
+<span class="text-xs font-bold text-forest block">Desk Hours</span>
+<span>Monday – Saturday, 9:00 AM – 7:00 PM IST</span>
+</div>
+</div>
+</div>
+<!-- Editorial Portrait Card -->
+<div class="pt-2">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/60 group">
+<img alt="Warm editorial portrait of a young Indian data engineer at work" class="w-full h-44 object-cover object-center group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDdx0HI-QACVnvTOM5BHoQp-DTxK3esdE3y8YznicePux4vQPlamEw-JOj6JnrkPNXY1CK2h9Aq56UtoDwHa_hXynBiFiPTWuNbZ5nWlQOXdaKT7AEK8FdVaNHwutx2bU7E6fD-cnd_W6iRPJcYIGrTg_RVXo24YyhBpcKOXZBxINfKI2QFWpAgzRm_nUMJjHw5Fi7IBV5w92AXCIjDVuD79ZAi9TuNlILSXG_Ch825-w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-forest/85 via-forest/20 to-transparent flex items-end p-4">
+<div class="text-[#f7f4ed]">
+<span class="font-code text-[10px] tracking-wider uppercase text-tertiary-fixed font-bold block">1-on-1 Guidance</span>
+<p class="font-serif text-sm font-medium leading-snug">Speak with mentors who know the real enterprise data landscape.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- WHAT HAPPENS AFTER YOU BOOK? (3 Editorial Milestones) -->
+<section class="max-w-7xl mx-auto px-6 py-14 w-full">
+<div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+<span class="font-code text-xs uppercase tracking-wider text-forest font-bold">TRANSPARENT PROCESS</span>
+<h2 class="font-serif text-3xl sm:text-4xl text-forest font-semibold">What happens after you book?</h2>
+<p class="text-sm text-on-surface-variant">No surprises, no pressure. Here is exactly how we run your diagnostic call.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Step 1 -->
+<div class="p-7 rounded-2xl bg-surface-container-lowest border border-outline-variant/70 shadow-xs relative space-y-3">
+<span class="font-serif text-3xl font-bold text-saffron-dark/80 block">01</span>
+<h3 class="font-serif text-xl font-bold text-forest">Instant Confirmation</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Instant WhatsApp and Email confirmation with your mentor’s calendar invite, call link, and an optional 3-minute career baseline questionnaire.
+            </p>
+</div>
+<!-- Step 2 -->
+<div class="p-7 rounded-2xl bg-surface-container-lowest border border-outline-variant/70 shadow-xs relative space-y-3">
+<span class="font-serif text-3xl font-bold text-saffron-dark/80 block">02</span>
+<h3 class="font-serif text-xl font-bold text-forest">30-Min Diagnostic Conversation</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              1-on-1 deep dive into your resume gaps, technical background, and current market expectations with a practicing engineer—not an aggressive telecaller.
+            </p>
+</div>
+<!-- Step 3 -->
+<div class="p-7 rounded-2xl bg-surface-container-lowest border border-outline-variant/70 shadow-xs relative space-y-3">
+<span class="font-serif text-3xl font-bold text-saffron-dark/80 block">03</span>
+<h3 class="font-serif text-xl font-bold text-forest">Customized Technical Blueprint</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Receive a tailored step-by-step roadmap specifying which projects (Databricks, PySpark, Fabric or SQL) will actually unlock high-intent interview callbacks.
+            </p>
+</div>
+</div>
+</section>
+<!-- VERIFIED STUDENT VOICE / SOCIAL PROOF -->
+<section class="max-w-7xl mx-auto px-6 py-6 w-full">
+<div class="p-8 md:p-12 rounded-3xl bg-secondary-fixed/50 border border-outline-variant relative overflow-hidden">
+<div class="max-w-3xl space-y-5">
+<div class="flex items-center gap-1.5 text-saffron-dark">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-code text-xs font-bold text-forest ml-2 tracking-wider">VERIFIED ALUMNI CALL</span>
+</div>
+<blockquote class="font-serif text-xl sm:text-2xl text-forest italic leading-relaxed">
+              “I was skeptical this would be another high-pressure sales pitch. Instead, the mentor spent 35 minutes dissecting why my ETL projects weren't getting callbacks and gave me 3 exact Databricks architecture projects to build. That clarity was game-changing.”
+            </blockquote>
+<div class="flex items-center gap-3 pt-2">
+<img alt="Rohit Deshmukh" class="w-12 h-12 rounded-full object-cover border-2 border-forest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxjOZqqrsU8evWhuZRmDupUI9td7UMqua7KbmDiyF7dveCVN6UoEaE9v_cUlujxYDmCic9XzJ93pBvaTdP1LyOJ9n8Mpab2Y2GgaiBmB48T16KhBEQyVOv_zPUmWeCDRlfE8cHQCRnz-VdJIVW0HnbVK10_JBsCTQLAACLJwTFSWktSHmeo8LTtDzCb0sDJhTWEekkM7H_jDJPq29Khq6nKwQNLzB3r1Q4KaZoo0Ql"/>
+<div>
+<div class="font-serif font-bold text-base text-forest">Rohit Deshmukh</div>
+<div class="text-xs text-on-surface-variant font-medium">Transitioned: QA Tester → Azure Data Engineer (11.5 LPA)</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TRANSPARENT ADVICE & FAQS SECTION -->
+<section class="max-w-7xl mx-auto px-6 pt-12 pb-20 w-full">
+<div class="max-w-3xl mx-auto text-center space-y-3 mb-10">
+<span class="font-code text-xs uppercase tracking-wider text-forest font-bold">TRANSPARENT ADVICE</span>
+<h2 class="font-serif text-3xl sm:text-4xl font-semibold text-forest">Frequently Asked Questions</h2>
+<p class="text-sm text-on-surface-variant">
+            Everything you need to know about the 30-minute free diagnostic call before you book.
+          </p>
+</div>
+<div class="max-w-3xl mx-auto space-y-4">
+<!-- FAQ 1 -->
+<div class="rounded-2xl bg-surface-container-lowest p-6 border border-outline-variant/70 shadow-xs">
+<h3 class="font-serif text-lg font-bold text-forest flex items-start gap-3">
+<span class="material-symbols-outlined text-saffron-dark text-xl mt-0.5">help</span>
+<span>Is the career call really 100% free?</span>
+</h3>
+<p class="text-xs sm:text-sm text-on-surface-variant mt-2.5 pl-8 leading-relaxed">
+              Yes, completely free. No credit card required and no hidden charges. Swayambhu Academy hosts these sessions because we believe learners deserve realistic, actionable guidance rather than deceptive marketing promises.
+            </p>
+</div>
+<!-- FAQ 2 -->
+<div class="rounded-2xl bg-surface-container-lowest p-6 border border-outline-variant/70 shadow-xs">
+<h3 class="font-serif text-lg font-bold text-forest flex items-start gap-3">
+<span class="material-symbols-outlined text-saffron-dark text-xl mt-0.5">person_search</span>
+<span>Who will I actually speak with on the call?</span>
+</h3>
+<p class="text-xs sm:text-sm text-on-surface-variant mt-2.5 pl-8 leading-relaxed">
+              You will speak directly with an active IT mentor or data engineering architect who has industry experience. You will <strong>never</strong> speak with an aggressive commission-based telecaller or pushy sales representative.
+            </p>
+</div>
+<!-- FAQ 3 -->
+<div class="rounded-2xl bg-surface-container-lowest p-6 border border-outline-variant/70 shadow-xs">
+<h3 class="font-serif text-lg font-bold text-forest flex items-start gap-3">
+<span class="material-symbols-outlined text-saffron-dark text-xl mt-0.5">event_repeat</span>
+<span>What if I can't attend at the scheduled time?</span>
+</h3>
+<p class="text-xs sm:text-sm text-on-surface-variant mt-2.5 pl-8 leading-relaxed">
+              Life happens! You can reschedule easily in 1 click through the confirmation email you receive, or drop a quick WhatsApp message to <a class="text-forest font-bold underline hover:text-saffron-dark" href="https://wa.me/919867106569">+91 98671 06569</a> with your preferred alternate time.
+            </p>
+</div>
+<!-- FAQ 4 -->
+<div class="rounded-2xl bg-surface-container-lowest p-6 border border-outline-variant/70 shadow-xs">
+<h3 class="font-serif text-lg font-bold text-forest flex items-start gap-3">
+<span class="material-symbols-outlined text-saffron-dark text-xl mt-0.5">description</span>
+<span>Do I need to prepare anything before the session?</span>
+</h3>
+<p class="text-xs sm:text-sm text-on-surface-variant mt-2.5 pl-8 leading-relaxed">
+              Having an updated resume or a link to your LinkedIn profile helps our mentor provide deep, targeted feedback. Even if you are starting from zero technical knowledge, coming with your questions and career ambitions is more than enough.
+            </p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Editorial Footer: Deep Forest Green Palette matching Home -->
+<footer class="w-full bg-[#123c32] text-[#f7f4ed]">
+<div class="max-w-7xl mx-auto px-6 pt-16 pb-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+<div class="lg:col-span-2 space-y-4">
+<div class="flex items-center gap-3">
+<img alt="Swayambhu Academy Logo" class="h-8 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ALJJyrDwZECXPPXeeQztwY7AGe9FhMfRYm2WsSzrQZhK9aEco7wwhD8nHNw2nZ7EU7FEAijncriovhyXhlsLuUFQ2Wwyr_5Guvx8X6BnCXpXKHFbHGauIj9qqC5DA2scoRrW76jwhnTARhf6qSA1XlGUsinr6lg-sDymOqorSWX3ccp66WS48BZUFkCu5sNiTLVdSR-Is40jvv3uMmk7urumQ48S09otF8nFznPFpjrM7aho"/>
+<span class="font-serif text-xl font-bold tracking-tight text-[#f7f4ed]">Swayambhu Academy</span>
+</div>
+<p class="text-xs sm:text-sm text-[#f7f4ed]/70 max-w-sm leading-relaxed">
+            Bridging ambition and industry reality through live, project-backed IT training and career mentorship.
+          </p>
+<div class="pt-2 space-y-2 text-xs text-[#f7f4ed]/80 font-sans">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-saffron text-base">location_on</span>
+<span>Mumbai, Maharashtra, India</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-saffron text-base">phone</span>
+<a class="hover:text-saffron transition-colors" href="tel:+919867106569">+91 98671 06569</a>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-saffron text-base">mail</span>
+<a class="hover:text-saffron transition-colors" href="mailto:academyswayambhu@gmail.com">academyswayambhu@gmail.com</a>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-saffron text-base">schedule</span>
+<span>Mon–Sat, 9:00 AM – 7:00 PM IST</span>
+</div>
+</div>
+</div>
+<div>
+<div class="font-serif text-sm text-[#f7f4ed] font-semibold mb-4 tracking-wider uppercase">Programs</div>
+<ul class="space-y-2.5 text-xs text-[#f7f4ed]/70">
+<li><a class="hover:text-saffron transition-colors" data-path="data-engineering-bootcamp" href="#">Data Engineering Bootcamp</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="data-analytics-power-bi" href="#">Data Analytics &amp; Power BI</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="azure-data-engineer" href="#">Azure Data Engineer</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="ai-fundamentals" href="#">AI Fundamentals</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="sql-database" href="#">SQL &amp; Database</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="etl-architecture" href="#">ETL Architecture</a></li>
+</ul>
+</div>
+<div>
+<div class="font-serif text-sm text-[#f7f4ed] font-semibold mb-4 tracking-wider uppercase">Quick Links</div>
+<ul class="space-y-2.5 text-xs text-[#f7f4ed]/70">
+<li><a class="hover:text-saffron transition-colors" data-path="outcomes" href="#">Outcomes</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="curriculum-standard" href="#">Curriculum Standard</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="about" href="#">About Swayambhu</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="mentor-network" href="#">Mentor Network</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="student-stories" href="#">Student Stories</a></li>
+<li><a class="hover:text-saffron transition-colors" data-path="faq" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<div class="font-serif text-sm text-[#f7f4ed] font-semibold mb-4 tracking-wider uppercase">Connect</div>
+<p class="text-xs text-[#f7f4ed]/70 mb-4 leading-relaxed">Direct lines to our counselor &amp; mentor desk.</p>
+<div class="flex flex-col gap-2.5 text-xs text-[#f7f4ed]/80">
+<a class="flex items-center gap-2 hover:text-saffron transition-colors" href="https://wa.me/919867106569" target="_blank">
+<span class="material-symbols-outlined text-saffron text-base">chat</span>
+<span>WhatsApp: +91 98671 06569</span>
+</a>
+<a class="flex items-center gap-2 hover:text-saffron transition-colors" href="#">
+<span class="material-symbols-outlined text-saffron text-base">share</span>
+<span>LinkedIn</span>
+</a>
+<a class="flex items-center gap-2 hover:text-saffron transition-colors" href="#">
+<span class="material-symbols-outlined text-saffron text-base">photo_camera</span>
+<span>Instagram</span>
+</a>
+<a class="flex items-center gap-2 hover:text-saffron transition-colors" href="#">
+<span class="material-symbols-outlined text-saffron text-base">public</span>
+<span>YouTube Channel</span>
+</a>
+</div>
+</div>
+</div>
+<div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#f7f4ed]/60">
+<p>© 2025 Swayambhu Academy. All rights reserved.</p>
+<div class="flex flex-wrap items-center gap-6">
+<a class="hover:text-[#f7f4ed] transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a>
+<a class="hover:text-[#f7f4ed] transition-colors" data-path="terms-of-service" href="#">Terms of Service</a>
+<a class="hover:text-[#f7f4ed] transition-colors" data-path="placement-assistance-terms" href="#">Placement Terms</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Interactive Form Stepper JavaScript -->
+<script>
+    let currentStep = 1;
+    const totalSteps = 4;
+
+    const stepTitles = [
+      "PERSONAL CONTACT",
+      "CURRENT BACKGROUND",
+      "GOAL & PROGRAM",
+      "PREFERRED TIME SLOT"
+    ];
+
+    function updateStepUI() {
+      for (let i = 1; i <= totalSteps; i++) {
+        const pane = document.getElementById('step-pane-' + i);
+        const prog = document.getElementById('prog-bar-' + i);
+        const tag = document.getElementById('step-tag-' + i);
+
+        if (pane) {
+          if (i === currentStep) {
+            pane.classList.remove('hidden');
+          } else {
+            pane.classList.add('hidden');
+          }
+        }
+
+        if (prog) {
+          if (i <= currentStep) {
+            prog.classList.add('bg-forest');
+            prog.classList.remove('bg-surface-container-high');
+          } else {
+            prog.classList.remove('bg-forest');
+            prog.classList.add('bg-surface-container-high');
+          }
+        }
+
+        if (tag) {
+          if (i === currentStep) {
+            tag.classList.add('font-bold', 'text-forest');
+            tag.classList.remove('text-outline');
+          } else if (i < currentStep) {
+            tag.classList.add('text-forest');
+            tag.classList.remove('font-bold', 'text-outline');
+          } else {
+            tag.classList.remove('font-bold', 'text-forest');
+            tag.classList.add('text-outline');
+          }
+        }
+      }
+
+      const stepCountLabel = document.getElementById('step-count-label');
+      const stepTitleLabel = document.getElementById('step-title-label');
+      if (stepCountLabel) stepCountLabel.textContent = `STEP ${currentStep} OF ${totalSteps}`;
+      if (stepTitleLabel) stepTitleLabel.textContent = stepTitles[currentStep - 1];
+
+      const prevBtn = document.getElementById('prev-btn');
+      const nextBtnText = document.getElementById('next-btn-text');
+      const nextBtnIcon = document.getElementById('next-btn-icon');
+
+      if (prevBtn) {
+        if (currentStep > 1) {
+          prevBtn.classList.remove('hidden');
+        } else {
+          prevBtn.classList.add('hidden');
+        }
+      }
+
+      if (nextBtnText && nextBtnIcon) {
+        if (currentStep === totalSteps) {
+          nextBtnText.textContent = "Confirm Free Career Call (30 Mins)";
+          nextBtnIcon.textContent = "verified";
+        } else {
+          nextBtnText.textContent = `Continue to Step ${currentStep + 1}`;
+          nextBtnIcon.textContent = "arrow_forward";
+        }
+      }
+    }
+
+    function nextStep() {
+      if (currentStep === 1) {
+        const name = document.getElementById('fullName');
+        const email = document.getElementById('email');
+        const phone = document.getElementById('phone');
+        if (!name.checkValidity() || !email.checkValidity() || !phone.checkValidity()) {
+          name.reportValidity() || email.reportValidity() || phone.reportValidity();
+          return;
+        }
+      }
+
+      if (currentStep < totalSteps) {
+        currentStep++;
+        updateStepUI();
+      } else {
+        showSuccess();
+      }
+    }
+
+    function prevStep() {
+      if (currentStep > 1) {
+        currentStep--;
+        updateStepUI();
+      }
+    }
+
+    function showSuccess() {
+      for (let i = 1; i <= totalSteps; i++) {
+        const pane = document.getElementById('step-pane-' + i);
+        if (pane) pane.classList.add('hidden');
+      }
+      const successPane = document.getElementById('step-pane-success');
+      if (successPane) successPane.classList.remove('hidden');
+
+      const actions = document.getElementById('form-actions-bar');
+      const trust = document.getElementById('trust-footer');
+      if (actions) actions.classList.add('hidden');
+      if (trust) trust.classList.add('hidden');
+
+      const stepCountLabel = document.getElementById('step-count-label');
+      const stepTitleLabel = document.getElementById('step-title-label');
+      if (stepCountLabel) stepCountLabel.textContent = "COMPLETED";
+      if (stepTitleLabel) stepTitleLabel.textContent = "BOOKING CONFIRMED";
+    }
+  </script>
+</body></html>
