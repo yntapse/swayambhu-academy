@@ -1,0 +1,4 @@
+import { Footer } from "../../components/Footer";
+import { InquiryForm } from "../../components/InquiryForm";
+import { SiteHeader } from "../../components/SiteHeader";
+export default function BookACall() { return <main><SiteHeader /><section className="contact-page"><div><p className="eyebrow">CAREER CONVERSATION</p><h1>Start with a more useful question.</h1><p className="lede">Tell us where you want to go. We will help you think through a practical next step and the learning path that supports it.</p><div className="contact-points"><p><strong>For thoughtful decisions</strong>Talk through your direction before committing to a program.</p><p><strong>For working professionals</strong>Explore a learning rhythm that fits alongside your current responsibilities.</p></div></div><div className="form-panel"><h2>Request a call</h2><p>A short note is enough to begin.</p><InquiryForm /></div></section><Footer /></main>; }
