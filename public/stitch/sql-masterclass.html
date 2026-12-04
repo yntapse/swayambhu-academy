@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SQL Developer Program | Swayambhu Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#123c32;--forest-dark:#092a22;--gold:#d9a441;--cream:#f7f4ed;--sage:#dde8df;--ink:#121713;--muted:#56615a;--white:#fff;--line:rgba(18,60,50,.14)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Manrope,sans-serif}a{color:inherit;text-decoration:none}p{line-height:1.7}.serif,h1,h2,h3{font-family:"Playfair Display",serif}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(3rem,7vw,6.3rem);line-height:1;letter-spacing:-.045em;max-width:12ch;margin-bottom:1.5rem}h2{font-size:clamp(2.25rem,4.4vw,4.1rem);line-height:1.08;letter-spacing:-.035em;margin-bottom:1rem}h3{font-size:1.35rem;line-height:1.2}.container{width:min(1180px,calc(100% - 40px));margin:0 auto}.nav{position:sticky;top:0;z-index:20;background:rgba(247,244,237,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav-inner{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font:600 1.1rem "Playfair Display",serif}.brand img{width:54px;height:54px;object-fit:contain}.nav-links{display:flex;gap:28px;font-size:.9rem;font-weight:600;color:#414845}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;background:var(--forest);color:#fff;padding:14px 22px;font-weight:700;font-size:.9rem;cursor:pointer}.button.gold{background:var(--gold);color:var(--forest-dark)}.button.ghost{background:transparent;color:var(--forest);border:1px solid var(--forest)}.eyebrow{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--forest)}.hero{padding:82px 0 76px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center}.hero em{color:var(--forest);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:10px}.lede{font-size:1.12rem;color:#414845;max-width:62ch}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.offer-card{background:var(--forest);color:#fff;border-radius:24px;padding:34px;box-shadow:0 24px 50px rgba(18,60,50,.18)}.offer-card .eyebrow{color:#f5bd58}.offer-card .price-old{text-decoration:line-through;color:#b9c8c1;font-size:1.1rem}.offer-card .price{font:700 3.8rem "Playfair Display",serif;margin:.2rem 0}.offer-card p{color:#d9e6df}.metric-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px}.metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.metric strong{display:block;font:700 1.45rem "Playfair Display",serif;color:var(--forest)}.metric span{color:var(--muted);font-size:.82rem}.section{padding:88px 0}.section.sage{background:var(--sage)}.section.forest{background:var(--forest);color:#fff}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:42px}.section-head p{max-width:52ch;color:var(--muted)}.forest .section-head p{color:#c7d6cf}.journey{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}.journey-number{background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px}.journey-number strong{display:block;font:700 clamp(3.2rem,7vw,5.5rem) "Playfair Display",serif;color:var(--forest);line-height:1}.journey-number span{display:block;color:var(--gold);font-weight:800;margin-top:10px}.career-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.career-line span{padding:8px 12px;background:rgba(18,60,50,.07);border-radius:999px;font-size:.8rem;font-weight:700;color:var(--forest)}.projects{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.project{padding:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px}.project h3{color:#fff}.project p{font-size:.9rem;color:#c9d8d1}.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.module{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;min-height:210px}.module b{display:block;color:var(--gold);font-size:.75rem;letter-spacing:.12em;margin-bottom:18px}.module p{color:var(--muted);font-size:.9rem;margin:0}.included-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.included{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}.included h3{font-size:1.8rem;color:var(--forest)}.check-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:11px}.check-list li{position:relative;padding-left:24px;color:#414845;font-size:.94rem}.check-list li:before{content:"✓";position:absolute;left:0;color:var(--forest);font-weight:800}.outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.outcome{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}.outcome .result{color:var(--gold);font-weight:800;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}.outcome h3{margin:.7rem 0 .4rem;color:var(--forest)}.outcome p{font-size:.9rem;color:var(--muted);margin-bottom:0}.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}.quote{padding:28px;border-radius:18px;background:var(--sage);color:var(--forest)}.quote p{font-family:"Playfair Display",serif;font-size:1.18rem;line-height:1.55}.quote span{font-size:.78rem;font-weight:800;color:#56615a}.faq{display:grid;gap:12px;max-width:900px;margin:0 auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 22px}.faq summary{cursor:pointer;padding:20px 0;font-weight:800;color:var(--forest)}.faq details p{padding:0 0 20px;color:var(--muted);margin:0}.cta{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:var(--forest);color:#fff;border-radius:24px;padding:48px}.cta p{color:#cfddd7}.contact-list{display:grid;gap:8px;font-size:.92rem;color:#e9f0ec}.footer{background:var(--forest-dark);color:#d7e2dc;padding:36px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:24px}.footer-brand{display:flex;align-items:center;gap:12px;font-family:"Playfair Display",serif;font-size:1.15rem;color:#fff}.footer-brand img{width:52px;height:52px;object-fit:contain;background:#fff;border-radius:10px}.fine{font-size:.76rem;color:#9eb1a8}.note{font-size:.76rem;color:#717975;margin-top:12px}
+    @media(max-width:900px){.nav-links{display:none}.hero-grid,.journey,.cta{grid-template-columns:1fr}.hero{padding-top:52px}.metric-strip,.projects{grid-template-columns:repeat(2,1fr)}.modules,.outcomes{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:18px}.offer-card{max-width:520px}.included-grid{grid-template-columns:1fr}}
+    @media(max-width:600px){.container{width:min(100% - 28px,1180px)}.nav-inner{height:72px}.brand span{display:none}.brand img{width:48px;height:48px}.nav-cta{padding:11px 14px;font-size:.78rem}h1{font-size:3.2rem}.section{padding:64px 0}.metric-strip,.projects,.modules,.outcomes,.quotes{grid-template-columns:1fr}.offer-card,.journey-number,.cta{padding:26px}.footer-inner{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/" target="_top"><img src="/assets/swayambhu-logo.png" alt="Swayambhu Academy logo"><span>Swayambhu Academy</span></a>
+      <nav class="nav-links" aria-label="Primary"><a href="/programs" target="_top">Programs</a><a href="#curriculum">Curriculum</a><a href="#outcomes">Success Stories</a><a href="/book-a-call" target="_top">Contact</a></nav>
+      <a class="nav-cta" href="/book-a-call" target="_top">Book a Free Career Call</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">30-Day Job-Oriented Program</p>
+            <h1>Become an industry-ready <em>SQL Developer.</em></h1>
+            <p class="lede">Build from database fundamentals to advanced querying, performance tuning, administration and live industry projects—with daily practice, mentor guidance and career support.</p>
+            <div class="actions"><a class="button gold" href="/book-a-call" target="_top">Discuss Your Career Path</a><a class="button ghost" href="#curriculum">View Curriculum</a></div>
+          </div>
+          <aside class="offer-card">
+            <p class="eyebrow">Masterclass offer</p>
+            <div class="price-old">₹10,000</div>
+            <div class="price">₹7,500</div>
+            <p>25% off the full SQL Developer Program. Cohorts are limited so assignments and resumes can receive personal review.</p>
+            <a class="button gold" href="/book-a-call" target="_top">Check Cohort Availability</a>
+            <div class="note" style="color:#b9c8c1">Offer and seat availability should be confirmed with the academy.</div>
+          </aside>
+        </div>
+        <div class="metric-strip">
+          <div class="metric"><strong>35+</strong><span>hours of live training</span></div>
+          <div class="metric"><strong>50+</strong><span>hands-on exercises</span></div>
+          <div class="metric"><strong>100+</strong><span>interview questions</span></div>
+          <div class="metric"><strong>25+</strong><span>real-world assignments</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sage">
+      <div class="container journey">
+        <div class="journey-number"><p class="eyebrow">Founder journey</p><strong>₹1.2 → ₹37 LPA</strong><span>Built one industry skill at a time</span></div>
+        <div><p class="eyebrow">Experience behind the program</p><h2>SQL was the foundation for a career in data leadership</h2><p>The academy’s masterclass shares a journey from an early ₹1.2 LPA role through Reliance, ICICI Bank, Eros, YES Bank and LTIMindtree, where the path expanded from SQL into data warehousing, Power BI, Azure and data engineering. The curriculum is taught from project, production, interview and mentoring experience.</p><div class="career-line"><span>Reliance</span><span>ICICI Bank</span><span>Eros</span><span>YES Bank</span><span>LTIMindtree</span></div></div>
+      </div>
+    </section>
+
+    <section class="section forest">
+      <div class="container"><div class="section-head"><div><p class="eyebrow" style="color:#f5bd58">Real industry projects</p><h2>Practice in the domains where SQL does real work</h2></div><p>Build tables, relationships, views and stored procedures around realistic business requirements—not isolated syntax exercises.</p></div><div class="projects"><article class="project"><h3>Banking</h3><p>Transactions, customer data, reporting logic and operational queries.</p></article><article class="project"><h3>Hospital</h3><p>Patient, appointment and care data modeled for reliable access.</p></article><article class="project"><h3>HRMS</h3><p>Employee data, payroll-oriented logic and workforce reporting.</p></article><article class="project"><h3>Retail</h3><p>Products, sales, inventory and performance reporting use cases.</p></article></div></div>
+    </section>
+
+    <section class="section" id="curriculum">
+      <div class="container"><div class="section-head"><div><p class="eyebrow">12 in-depth modules</p><h2>From fundamentals to production-ready SQL</h2></div><p>The complete roadmap covers 16 steps across database foundations, development, optimization, administration and live projects.</p></div><div class="modules">
+        <article class="module"><b>MODULE 01</b><h3>Database Fundamentals</h3><p>DBMS, RDBMS, SQL vs NoSQL, OLTP vs OLAP and architecture.</p></article>
+        <article class="module"><b>MODULE 02</b><h3>Installation & Environment</h3><p>SQL Server, SSMS, Azure Data Studio, backup and restore.</p></article>
+        <article class="module"><b>MODULE 03</b><h3>Database Design</h3><p>Keys, constraints, relationships, ER diagrams and normalization.</p></article>
+        <article class="module"><b>MODULE 04</b><h3>SQL Fundamentals</h3><p>SELECT, DDL, DML, MERGE, transactions and permissions.</p></article>
+        <article class="module"><b>MODULE 05</b><h3>SQL Functions</h3><p>Aggregate, string, date, CASE, ISNULL and COALESCE.</p></article>
+        <article class="module"><b>MODULE 06</b><h3>SQL Joins & Sets</h3><p>INNER, LEFT, RIGHT, FULL, SELF, CROSS, UNION and INTERSECT.</p></article>
+        <article class="module"><b>MODULE 07</b><h3>Advanced Querying</h3><p>Subqueries, EXISTS, CTEs, recursive CTEs and window functions.</p></article>
+        <article class="module"><b>MODULE 08</b><h3>Database Programming</h3><p>Views, stored procedures, user-defined functions and triggers.</p></article>
+        <article class="module"><b>MODULE 09</b><h3>Performance Tuning</h3><p>Indexes, execution plans, statistics, DMVs and optimization.</p></article>
+        <article class="module"><b>MODULE 10</b><h3>Advanced SQL</h3><p>Temp tables, dynamic SQL, PIVOT, XML, JSON and APPLY.</p></article>
+        <article class="module"><b>MODULE 11</b><h3>Server Administration</h3><p>Logins, users, roles, SQL Agent, jobs and monitoring.</p></article>
+        <article class="module"><b>MODULE 12</b><h3>Real-Time Development</h3><p>Banking, Hospital, HRMS, Retail, reporting and ETL basics.</p></article>
+      </div></div>
+    </section>
+
+    <section class="section sage">
+      <div class="container"><div class="section-head"><div><p class="eyebrow">Everything included</p><h2>Training and career preparation in one program</h2></div><p>Daily 1–2 hour live sessions, practicals in every session, assignments, weekly challenges, doubt-solving and progressive learning from basics to advanced.</p></div><div class="included-grid">
+        <article class="included"><h3>SQL training</h3><ul class="check-list"><li>50+ business-scenario problems</li><li>Practice datasets and SQL scripts</li><li>Real-time production use cases</li><li>Course notes and study material</li><li>Weekly assessments and challenges</li><li>Query-optimization sessions</li></ul></article>
+        <article class="included"><h3>Career support</h3><ul class="check-list"><li>Resume building and ATS optimization</li><li>LinkedIn and Naukri optimization</li><li>Mock technical and HR interviews</li><li>Career guidance and learning roadmap</li><li>Placement assistance and job referrals</li><li>Completion certificate and community access</li></ul></article>
+      </div></div>
+    </section>
+
+    <section class="section" id="outcomes">
+      <div class="container"><div class="section-head"><div><p class="eyebrow">Success stories</p><h2>Real learners, documented career outcomes</h2></div><p>Outcomes and learner feedback below are drawn from the academy’s supplied SQL masterclass materials.</p></div><div class="outcomes">
+        <article class="outcome"><div class="result">Trained & placed</div><h3>Dipesh Jagtap</h3><p>Graduate engineering trainee who completed training and placement support with the academy.</p></article>
+        <article class="outcome"><div class="result">Trained & placed</div><h3>Vishal Mhadase</h3><p>SQL-focused learner who completed training and placement support with the academy.</p></article>
+        <article class="outcome"><div class="result">100% salary hike</div><h3>Shriom Chavan</h3><p>SQL developer and data-platform professional with a documented salary increase.</p></article>
+        <article class="outcome"><div class="result">100% hike · EXTC to IT</div><h3>Aarti Kapadane</h3><p>Technical architect who transitioned from electronics and telecom into an IT career.</p></article>
+        <article class="outcome"><div class="result">100% salary hike</div><h3>Rahul Golhe</h3><p>Senior Azure data engineer with a documented salary increase.</p></article>
+        <article class="outcome"><div class="result">Civil engineering to IT</div><h3>Yash Jagtap</h3><p>Moved from a civil-engineering background into a data-engineering role.</p></article>
+      </div><div class="quotes"><blockquote class="quote"><p>“The guidance was very practical and easy to follow. The live projects helped me gain hands-on experience and improved my confidence in solving real-world problems.”</p><span>VERIFIED LEARNER FEEDBACK</span></blockquote><blockquote class="quote"><p>“The live projects helped me understand industry best practices, pipeline design, debugging and performance optimization.”</p><span>VERIFIED LEARNER FEEDBACK</span></blockquote></div></div>
+    </section>
+
+    <section class="section sage">
+      <div class="container"><div class="section-head" style="display:block;text-align:center"><p class="eyebrow">Your questions, answered</p><h2 style="margin-left:auto;margin-right:auto">Start from where you are</h2></div><div class="faq">
+        <details open><summary>I’m a beginner. Can I join?</summary><p>Yes. The program starts with database fundamentals and builds step by step.</p></details>
+        <details><summary>What if I’m working?</summary><p>Sessions are recorded, so you can learn at your own pace when you miss a live class.</p></details>
+        <details><summary>What if I’m not confident yet?</summary><p>Practicals, mock interviews and career guidance are included specifically to build applied confidence.</p></details>
+        <details><summary>Will I get a job?</summary><p>No responsible academy can promise a job. Swayambhu provides a structured program, projects, interview preparation, resume support and mentorship. Outcomes depend on effort and consistency.</p></details>
+      </div></div>
+    </section>
+
+    <section class="section"><div class="container cta"><div><p class="eyebrow" style="color:#f5bd58">Take the first step</p><h2>Map your path into SQL and data careers</h2><p>Discuss your background, goals and the right cohort with the Swayambhu Academy team.</p><div class="actions"><a class="button gold" href="/book-a-call" target="_top">Book a Free Career Call</a><a class="button" href="tel:+919867106569">Call +91 98671 06569</a></div></div><div class="contact-list"><strong>Academy contact</strong><span>Mumbai, Maharashtra, India</span><span>academyswayambhu@gmail.com</span><span>Mon–Sat, 9:00 AM–7:00 PM IST</span></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/swayambhu-logo.png" alt="Swayambhu Academy logo"><span>Swayambhu Academy</span></div><div class="fine">© 2026 Swayambhu Academy. All rights reserved.</div></div></footer>
+</body>
+</html>

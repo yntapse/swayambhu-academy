@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Swayambhu Academy | Build your technical career",
-  description: "Career-focused technical learning for ambitious builders.",
+  title: "Swayambhu Academy | Industry-ready data careers",
+  description:
+    "Live SQL, data engineering, analytics and cloud programs with real projects, expert mentorship and career support.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -4,8 +4,32 @@
   var nav = header && header.querySelector('nav');
   if (!nav) return;
 
+  // Use the official Swayambhu Academy logo supplied by the academy on every page.
+  var brand = header.querySelector('a[data-path="home"]');
+  if (brand) {
+    var mark = brand.querySelector('svg') || brand.querySelector(':scope > div');
+    if (mark) {
+      var logo = document.createElement('img');
+      logo.src = '/assets/swayambhu-logo.png';
+      logo.alt = 'Swayambhu Academy logo';
+      logo.className = 'sa-official-logo';
+      mark.replaceWith(logo);
+    }
+  }
+  var footerBrand = document.querySelector('footer svg') || document.querySelector('footer .material-symbols-outlined');
+  if (footerBrand) {
+    var footerMark = footerBrand.closest('div') || footerBrand;
+    var footerLogo = document.createElement('img');
+    footerLogo.src = '/assets/swayambhu-logo.png';
+    footerLogo.alt = 'Swayambhu Academy logo';
+    footerLogo.className = 'sa-official-logo sa-official-logo-footer';
+    footerMark.replaceWith(footerLogo);
+  }
+
   var style = document.createElement('style');
   style.textContent =
+    '.sa-official-logo{width:48px;height:48px;object-fit:contain;display:block;flex:0 0 auto;background:#fff;border-radius:4px}' +
+    '.sa-official-logo-footer{width:56px;height:56px}' +
     '.sa-menu-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;border:1px solid rgba(18,60,50,.2);background:transparent;color:#123c32;cursor:pointer}' +
     '.sa-menu-btn:focus-visible{outline:2px solid #123c32;outline-offset:2px}' +
     '.sa-menu-panel{position:fixed;left:0;right:0;background:#f6fbf3;border-bottom:1px solid rgba(18,60,50,.15);box-shadow:0 12px 24px rgba(18,60,50,.08);padding:8px 16px 16px;z-index:49;display:none}' +
