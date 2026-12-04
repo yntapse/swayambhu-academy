@@ -18,7 +18,9 @@
   }
   var footerBrand = document.querySelector('footer svg') || document.querySelector('footer .material-symbols-outlined');
   if (footerBrand) {
-    var footerMark = footerBrand.closest('div') || footerBrand;
+    var footerMark = footerBrand.tagName.toLowerCase() === 'svg'
+      ? footerBrand
+      : (footerBrand.parentElement || footerBrand);
     var footerLogo = document.createElement('img');
     footerLogo.src = '/assets/swayambhu-logo.png';
     footerLogo.alt = 'Swayambhu Academy logo';
