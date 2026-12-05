@@ -223,7 +223,7 @@
 </label>
 <div class="relative">
 <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-lg">person</span>
-<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="fullName" placeholder="e.g. Rahul Sharma" required="" type="text"/>
+<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="fullName" name="name" placeholder="e.g. Rahul Sharma" required="" type="text"/>
 </div>
 </div>
 <div>
@@ -232,7 +232,7 @@
 </label>
 <div class="relative">
 <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-lg">mail</span>
-<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="email" placeholder="e.g. rahul.sharma@example.com" required="" type="email"/>
+<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="email" name="email" placeholder="e.g. rahul.sharma@example.com" required="" type="email"/>
 </div>
 <p class="text-xs text-on-surface-variant mt-1.5">Meeting room invite &amp; preparation notes will be sent here.</p>
 </div>
@@ -245,7 +245,7 @@
 <span class="material-symbols-outlined text-forest text-base">chat</span>
 <span>+91</span>
 </div>
-<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-20 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="phone" placeholder="98671 06569" required="" type="tel"/>
+<input class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-20 pr-4 py-3 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest transition-all" id="phone" name="phone" placeholder="98671 06569" required="" type="tel"/>
 </div>
 <p class="text-xs text-on-surface-variant mt-1.5 flex items-center gap-1">
 <span class="material-symbols-outlined text-sm text-forest">check_circle</span> Automated WhatsApp ping sent 15 mins prior to call.
@@ -329,7 +329,7 @@
 </label>
 <div class="relative">
 <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-lg">hub</span>
-<select class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-10 py-3.5 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest appearance-none font-medium" id="programSelect" required="">
+<select class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl pl-11 pr-10 py-3.5 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest appearance-none font-medium" id="programSelect" name="program" required="">
 <option value="Data Engineering Bootcamp (PySpark, Databricks, Fabric)">Data Engineering Bootcamp (PySpark, Databricks, Fabric)</option>
 <option value="Data Analytics &amp; Power BI Mastery">Data Analytics &amp; Power BI Mastery</option>
 <option value="Microsoft Azure Data Engineer (DP-203)">Microsoft Azure Data Engineer (DP-203)</option>
@@ -344,7 +344,7 @@
 <label class="block text-sm font-semibold text-forest mb-1.5" for="careerTargetNote">
                       Primary Goal or Urgent Challenge (Optional)
                     </label>
-<textarea class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl p-3.5 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest resize-none leading-relaxed" id="careerTargetNote" placeholder="e.g. Current CTC is 4.5 LPA in QA; looking to transition into a Cloud Data Engineer position within 6 months." rows="3"></textarea>
+<textarea class="w-full bg-[#fdfbf7] border border-outline-variant rounded-xl p-3.5 text-sm text-on-surface focus:outline-none focus:border-forest focus:ring-1 focus:ring-forest resize-none leading-relaxed" id="careerTargetNote" name="goal" placeholder="e.g. Current CTC is 4.5 LPA in QA; looking to transition into a Cloud Data Engineer position within 6 months." rows="3"></textarea>
 </div>
 </div>
 </div>
@@ -452,7 +452,7 @@
 <span class="material-symbols-outlined text-saffron-dark text-base">lock</span>
 <span>100% Free consultation. Zero pressure or sales push. Honest technical mentorship only.</span>
 </div>
-</form>
+</form><iframe aria-hidden="true" name="formsubmit-frame" style="display:none" title="Form submission"></iframe>
 </div>
 <!-- RIGHT COLUMN: Warm Editorial Contact & Reassurance Panel (5 Cols) -->
 <div class="lg:col-span-5 space-y-6">
@@ -837,34 +837,22 @@
       }
     }
 
-    async function submitBooking() {
-      const selected = (name) => document.querySelector('input[name="' + name + '"]:checked')?.value || '';
-      const data = {
-        name: document.getElementById('fullName')?.value || '',
-        email: document.getElementById('email')?.value || '',
-        phone: document.getElementById('phone')?.value || '',
-        currentStatus: selected('currentStatus'),
-        experience: selected('experience'),
-        program: document.getElementById('programSelect')?.value || '',
-        goal: document.getElementById('careerTargetNote')?.value || '',
-        sessionMode: selected('sessionMode'),
-        timeSlot: selected('timeSlot'),
-        _subject: 'New career call booking - Swayambhu Academy',
-        _captcha: 'false'
-      };
-
-      let sent = false;
-      try {
-        const response = await fetch('https://formsubmit.co/ajax/info@swayambhuacademy.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(data)
-        });
-        sent = response.ok;
-      } catch (error) {
-        sent = false;
+    function submitBooking() {
+      const form = document.getElementById('career-form');
+      const name = document.getElementById('fullName')?.value || '';
+      function hidden(name, value) {
+        let input = form.querySelector('input[name="' + name + '"]');
+        if (!input) { input = document.createElement('input'); input.type = 'hidden'; input.name = name; form.appendChild(input); }
+        input.value = value;
       }
-      showSuccess(sent);
+      hidden('_subject', 'We received your Swayambhu Academy career call request');
+      hidden('_autoresponse', 'Hi ' + name.split(' ')[0] + ',\n\nThank you for booking a career consultation with Swayambhu Academy. We got your response and will connect with you shortly, usually within one working day.\n\nWe can support you with placement assistance, salary-hike guidance, career transitions, resume and LinkedIn improvement, mock interviews, live projects and practical data training.\n\nRegards,\nSwayambhu Academy\ninfo@swayambhuacademy.com\n+91 98671 06569');
+      hidden('_template', 'table');
+      form.action = 'https://formsubmit.co/info@swayambhuacademy.com';
+      form.method = 'POST';
+      form.target = 'formsubmit-frame';
+      HTMLFormElement.prototype.submit.call(form);
+      showSuccess(true);
     }
 
     function showSuccess(sent) {
