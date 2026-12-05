@@ -409,7 +409,7 @@
                     APPOINTMENT RESERVED
                   </span>
 <h2 class="font-serif text-3xl font-semibold text-forest">Your Career Session is Confirmed!</h2>
-<p class="text-sm text-on-surface-variant max-w-md mx-auto leading-relaxed">
+<p class="text-sm text-on-surface-variant max-w-md mx-auto leading-relaxed" id="booking-confirmation-text">
                     We've emailed your Google Meet link and prep sheet, and notified our counseling desk on WhatsApp. A mentor will reach out at your chosen slot.
                   </p>
 </div>
@@ -826,7 +826,7 @@
         currentStep++;
         updateStepUI();
       } else {
-        showSuccess();
+        submitBooking();
       }
     }
 
@@ -837,7 +837,37 @@
       }
     }
 
-    function showSuccess() {
+    async function submitBooking() {
+      const selected = (name) => document.querySelector('input[name="' + name + '"]:checked')?.value || '';
+      const data = {
+        name: document.getElementById('fullName')?.value || '',
+        email: document.getElementById('email')?.value || '',
+        phone: document.getElementById('phone')?.value || '',
+        currentStatus: selected('currentStatus'),
+        experience: selected('experience'),
+        program: document.getElementById('programSelect')?.value || '',
+        goal: document.getElementById('careerTargetNote')?.value || '',
+        sessionMode: selected('sessionMode'),
+        timeSlot: selected('timeSlot'),
+        _subject: 'New career call booking - Swayambhu Academy',
+        _captcha: 'false'
+      };
+
+      let sent = false;
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/info@swayambhuacademy.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        sent = response.ok;
+      } catch (error) {
+        sent = false;
+      }
+      showSuccess(sent);
+    }
+
+    function showSuccess(sent) {
       for (let i = 1; i <= totalSteps; i++) {
         const pane = document.getElementById('step-pane-' + i);
         if (pane) pane.classList.add('hidden');
@@ -854,6 +884,10 @@
       const stepTitleLabel = document.getElementById('step-title-label');
       if (stepCountLabel) stepCountLabel.textContent = "COMPLETED";
       if (stepTitleLabel) stepTitleLabel.textContent = "BOOKING CONFIRMED";
+      const confirmation = document.getElementById('booking-confirmation-text');
+      if (confirmation) confirmation.textContent = sent
+        ? 'We received your request at info@swayambhuacademy.com. A counsellor will contact you within one working day.'
+        : 'Your details are ready, but the email service needs activation. Please confirm instantly via WhatsApp or email info@swayambhuacademy.com.';
     }
   </script>
 <script src="/stitch/site-nav.js"></script></body></html>
